@@ -5,6 +5,10 @@ summary: "Create the Bundle that groups your Indicator Items on the page."
 parent: Set Up Salesforce Indicators
 nav_order: 1
 has_children: false
+previous_url: "/docs/setup/overview/"
+previous_title: "Setup Overview"
+next_url: "/docs/setup/indicator-item/"
+next_title: "The Indicator Item"
 ---
 
 {% include reading-time.html %}
@@ -77,5 +81,3 @@ See [Build Glanceable Indicators](../best-practices/index.md) for more design ti
 * Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key)
 * Optionally use the **New** button to add a new [Indicator Item Extension](item-extension) to an existing Item
 * Watch the 🎥 [Setup Video](https://www.youtube.com/watch?v=f76BGw0H2kg){:target="_blank"} for more details on how to setup Salesforce Indicators.
-
-

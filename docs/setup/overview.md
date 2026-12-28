@@ -6,6 +6,10 @@ parent: Set Up Salesforce Indicators
 nav_order: 0
 has_children: false
 step_progress: false
+previous_url: "/docs/setup/"
+previous_title: "Set Up Salesforce Indicators"
+next_url: "/docs/setup/indicator-bundle/"
+next_title: "The Indicator Bundle"
 ---
 
 ## Setup Overview

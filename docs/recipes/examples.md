@@ -6,6 +6,10 @@ parent: Recipes and Examples
 nav_order: 100
 has_children: false
 nav_exclude: false
+previous_url: "/docs/recipes/recipe-template/"
+previous_title: "Contribute a Recipe"
+next_url: "/docs/setup/"
+next_title: "Set Up Salesforce Indicators"
 ---
 
 ## Indicator Examples
@@ -122,4 +126,3 @@ Ideas collected for four objects that come up constantly. Case and Opportunity n
 
 * [Use Case for Indicators for Monitoring and Evaluation](../recipes/nonprofit/nonprofit.md#background-monitoring-and-evaluation)
 * [Use Case for Program and Case Management](../recipes/nonprofit/nonprofit.md#program-and-case-management-ideas)
-

@@ -5,6 +5,10 @@ summary: "Answers to common questions about cost, security, permissions, and who
 parent: About Salesforce Indicators
 nav_order: 5
 has_children: false
+previous_url: "/docs/about/brag-book/"
+previous_title: "Salesforce Indicators Brag Book"
+next_url: "/docs/about/getting-ready-to-contribute/"
+next_title: "Getting Ready to Contribute"
 ---
 
 ## Frequently Asked Questions

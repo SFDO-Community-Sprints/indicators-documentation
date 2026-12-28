@@ -4,6 +4,10 @@ title: Set Up Salesforce Indicators
 summary: "An overview of every feature of Indicators and where to find the help docs."
 nav_order: 40
 has_children: true
+previous_url: "/docs/recipes/examples/"
+previous_title: "Indicators Examples and Ideas"
+next_url: "/docs/setup/overview/"
+next_title: "Setup Overview"
 ---
 {% include reading-time.html %}
 

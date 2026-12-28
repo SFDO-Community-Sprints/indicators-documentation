@@ -5,6 +5,10 @@ summary: "Placement, design, and composition tips for your Indicator Bundles."
 parent: Build Glanceable Indicators
 nav_order: 40
 has_children: false
+previous_url: "/docs/best-practices/badges-and-pills/"
+previous_title: "Badges and Pills Tips and Colors"
+next_url: "/docs/best-practices/field-and-formula-tips/"
+next_title: "Field and Formula Tips"
 ---
 
 {% include reading-time.html %}

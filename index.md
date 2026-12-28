@@ -4,6 +4,11 @@ nav_order: 1
 description: "Salesforce Indicators helps users improve productivity and efficiency by providing at-a-glance visuals for your Salesforce records."
 permalink: /
 has_toc: false
+previous_url: "https://appexchange.salesforce.com/appxListingDetail?listingId=192aeb3a-1476-4028-a25c-954d48560eba"
+previous_title: "Salesforce Indicators Appexchange Listing"
+previous_no_external_icon: true
+next_url: "/docs/guided-pathway/"
+next_title: "Your Path to Success"
 ---
 
 ## What is Salesforce Indicators?
@@ -49,17 +54,10 @@ For more information see [What Indicators actually does](/docs/philosophy/index.
 >
 >This documentation is always in progress. Want to help? See **Help Build Indicators** on [Your Path to Success](/docs/guided-pathway/index.md) to find out how to help improve this documentation.
 
-## Next Steps
-* [Salesforce Indicators Appexchange Listing](https://appexchange.salesforce.com/appxListingDetail?listingId=192aeb3a-1476-4028-a25c-954d48560eba){:target="_blank"}
-* Start with [Your Path to Success](/docs/guided-pathway/index.md) 
-
 ## Contributed By
 This page has content contributed by:
 * Emma Keeling [salesforce_em](https://github.com/salesforce_em){:target="_blank"} and the team from Sprint 7, London 4-5 June 2024 
 * Gautam Kolan [gkolan](https://github.com/gkolan){:target="_blank"}
-
 {% comment %}
 This page could use more real screenshots showing the newer display styles (a Badge, a Pill, an Actions click-icon) - `TheKey.png` (just added) and `IndicatorsOnPage.png` are both Avatar-only; a live org screenshot of each newer style would make the pitch feel current rather than showing only the original look.
 {% endcomment %}
-
-

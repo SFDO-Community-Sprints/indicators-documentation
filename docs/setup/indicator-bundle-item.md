@@ -5,6 +5,10 @@ summary: "Link an Indicator Item to a Bundle, and add Click Actions."
 parent: Set Up Salesforce Indicators
 nav_order: 3
 has_children: false
+previous_url: "/docs/setup/indicator-item/"
+previous_title: "The Indicator Item"
+next_url: "/docs/setup/item-extension/"
+next_title: "The Indicator Item Extension"
 ---
 
 {% include reading-time.html %}
@@ -92,11 +96,3 @@ OR, alternatively:
 * Add Optional [Extensions](item-extension)
 * Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key)
 
-## Claude Notes
-{: .no_toc }
-
-{: .warning-title}
->🤖 Claude's Suggestions
->
->* **This "Rules" section substantially repeats** the "Action Confirmation Required" and "Show Action When False or Blank" explanations from [Indicator Actions](../best-practices/actions.md), just in compressed form. If that page changes how these behave, this section could quietly go stale. Consider trimming this to only what's specific to filling in the CMDT record, and linking to Actions for the "why."
->* The compact Action Fields table here duplicates the fuller [Indicator Actions > The Action Fields](../best-practices/actions.md#the-action-fields) table - reasonable to keep both (one is the CMDT reference, one is the explainer), but worth double-checking the two stay in sync when a field's behavior changes.

@@ -4,6 +4,10 @@ summary: "How Indicators stores its configuration in Custom Metadata Types."
 parent: Architecture & Technical Documentation
 nav_order: 1
 has_children: false
+previous_url: "/docs/technical-documentation/"
+previous_title: "Architecture & Technical Documentation"
+next_url: "/docs/technical-documentation/apex-classes/"
+next_title: "Apex Classes"
 ---
 
 {% include reading-time.html %}
@@ -27,4 +31,3 @@ For the code that reads this data, see [Apex Classes](apex-classes.md).
 
 
 **Contributed by:** [Tim Schug](https://github.com/tschug){:target="_blank"}
-

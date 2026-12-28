@@ -5,6 +5,10 @@ summary: "Set up an individual icon tied to one field."
 parent: Set Up Salesforce Indicators
 nav_order: 2
 has_children: false
+previous_url: "/docs/setup/indicator-bundle/"
+previous_title: "The Indicator Bundle"
+next_url: "/docs/setup/indicator-bundle-item/"
+next_title: "The Indicator Bundle Item"
 ---
 
 {% include reading-time.html %}

@@ -4,6 +4,10 @@ title: "Path 2 > Enhance your Indicators"
 parent: Your Path to Success
 nav_order: 2
 has_children: false
+previous_url: "/docs/guided-pathway/new-to-indicators/"
+previous_title: "Path 1 > New to Indicators"
+next_url: "/docs/guided-pathway/contribute-to-indicators/"
+next_title: "Path 3 > Help Build Indicators"
 ---
 
 ## Path 2 > Enhance your Indicators
@@ -42,11 +46,6 @@ You already have Salesforce Indicators running somewhere in your org. This path 
 
 * [Recipes](../recipes/index.md) and [Find a Recipe](../recipes/find-a-recipe.md) - filter by what you're trying to show, not just by object.
 * 🆕[Preview and Share Recipes](../recipes/share.md) - preview someone else's bundle before you commit to bringing it into your org, or share your own.
-
-### Next
-
-As you've been building and customizing Indicators, you've had some thoughts on how things could be done better... now it's time for [Path 3: Help Build Indicators](contribute-to-indicators.md).
-
 
 {: .info-title}
 >In Progress

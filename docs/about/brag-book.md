@@ -4,6 +4,10 @@ title: Salesforce Indicators Brag Book
 summary: "Stories and shout-outs from Salesforce Indicators users."
 nav_order: 1
 has_children: false
+previous_url: "/docs/about/"
+previous_title: "About Salesforce Indicators"
+next_url: "/docs/FAQs/"
+next_title: "FAQs"
 ---
 
 ## Brag Book

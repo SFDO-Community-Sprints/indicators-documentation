@@ -5,6 +5,10 @@ summary: "Choosing a display style, Badge colors, and icon tips for Badges and P
 parent: Build Glanceable Indicators
 nav_order: 30
 has_children: false
+previous_url: "/docs/best-practices/icon-tips-and-colors/"
+previous_title: "Icon Tips and Colors"
+next_url: "/docs/best-practices/bundle-tips/"
+next_title: "Bundle Tips"
 ---
 
 {% include reading-time.html %}
@@ -161,6 +165,3 @@ As Badges and Pills display so very differently in SLDS1 vs SLDS2, it's importan
 * [SLDS1 and SLDS2](slds2.md) for the broader differences between the Salesforce themes, and Dark Mode.
 * [Known Issues](../technical-documentation/known-issues.md#badges-and-pills) for the full list of Badges and Pills known issues.
 * [Build Glanceable Indicators](index.md#gallery-of-indicator-styles-and-themes) for a gallery of what each style looks like across SLDS1, SLDS2, and Dark Mode, plus more tips and tricks for Indicator Items, Icons, and Colors.
-
-
-

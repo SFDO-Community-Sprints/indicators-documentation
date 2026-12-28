@@ -3,6 +3,10 @@ layout: default
 title: Indicators Components
 nav_order: 46
 has_children: true
+previous_url: "/docs/best-practices/slds2/"
+previous_title: "SLDS1 and SLDS2"
+next_url: "/docs/components/flows/"
+next_title: "Flow Components"
 ---
 
 {% include reading-time.html %}
@@ -76,4 +80,3 @@ The original Component [Indicator List](indicator-list) has been deprecated (but
 
 ## Other Components and Apps
 One of the tenets of The Commons is that we need to also show you what else is out there, and what other apps could do similar things to our app. We invite you to submit a review for any app that helps you enhance your Lightning Pages. See the Table Of Contents below for the apps we have reviewed. 
-

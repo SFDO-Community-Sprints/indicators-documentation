@@ -5,6 +5,10 @@ summary: "Formula field ideas for driving Indicators from your data."
 parent: Build Glanceable Indicators
 nav_order: 50
 has_children: false
+previous_url: "/docs/best-practices/bundle-tips/"
+previous_title: "Bundle Tips"
+next_url: "/docs/best-practices/accessibility-tips/"
+next_title: "Accessibility Tips"
 ---
 {% include reading-time.html %}
 

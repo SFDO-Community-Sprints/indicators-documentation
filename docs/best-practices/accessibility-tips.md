@@ -5,6 +5,10 @@ summary: "What Indicators gives you to work with, and what's up to you as the Ad
 parent: Build Glanceable Indicators
 nav_order: 60
 has_children: false
+previous_url: "/docs/best-practices/field-and-formula-tips/"
+previous_title: "Field and Formula Tips"
+next_url: "/docs/best-practices/display-multiple/"
+next_title: "Display Multiple Tips"
 ---
 
 {% include reading-time.html %}

@@ -4,6 +4,10 @@ title: Find a Recipe
 summary: "Filter every recipe by cloud, display style, and function."
 parent: Recipes and Examples
 nav_order: 0
+previous_url: "/docs/recipes/"
+previous_title: "Recipes and Examples"
+next_url: "/docs/recipes/share/"
+next_title: "🆕Preview and Share Recipes"
 ---
 
 # Find a Recipe
@@ -135,6 +139,3 @@ Nonprofit: account-npsp, contact-npsp. A NEW category slug must be added to the
   applyFilters();
 })();
 </script>
-
-
-

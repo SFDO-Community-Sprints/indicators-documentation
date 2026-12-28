@@ -1,8 +1,12 @@
 ---
 layout: default
 title: Recipes and Examples
-nav_order: 10
+nav_order: 30
 has_children: true
+previous_url: "/docs/install/"
+previous_title: "Install Salesforce Indicators"
+next_url: "/docs/recipes/find-a-recipe/"
+next_title: "Find a Recipe"
 ---
 
 # Salesforce Indicators Recipes and Examples
@@ -30,9 +34,3 @@ Want to add a Recipe? See [Contribute a Recipe](recipe-template.md).
 
 ## More Recipe Ideas
 We've collected a list of ideas of where you could use Salesforce Indicators in your org. See [Indicators Ideas](../recipes/examples.md) for more ideas.
-
-
-
-
-
-

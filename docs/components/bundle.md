@@ -5,6 +5,10 @@ title: Indicator Bundle
 summary: "Redirects to The Indicator Bundle setup page."
 nav_order: 1
 has_children: false
+previous_url: "/docs/components/"
+previous_title: "Indicators Components"
+next_url: "/docs/components/flows/"
+next_title: "Flow Components"
 ---
 
 <meta http-equiv="refresh" content="0; url={{ '/docs/setup/indicator-bundle/' | relative_url }}">

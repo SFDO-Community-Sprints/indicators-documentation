@@ -5,6 +5,10 @@ title: Experience Cloud Components
 summary: "Using the Indicator Bundle on Experience Cloud pages."
 nav_order: 3
 has_children: false
+previous_url: "/docs/components/flows/"
+previous_title: "Flow Components"
+next_url: "/docs/components/other-solutions/"
+next_title: "Other Solutions to Enhance your Salesforce Org"
 ---
 
 
@@ -44,4 +48,3 @@ The Experience Cloud version of the Indicator Bundle works the same way as the [
 
 * Set up your [Indicator Bundle](../setup/indicator-bundle), [Indicator Items](../setup/indicator-item), and [Indicator Bundle Items](../setup/indicator-bundle-item) if you haven't already.
 * See [Permissions Explained](../technical-documentation/permissions-explained) to confirm what external users can and can't see.
-

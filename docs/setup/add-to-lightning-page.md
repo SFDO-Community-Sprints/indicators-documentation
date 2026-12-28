@@ -5,6 +5,10 @@ summary: "Place the Bundle on the page and choose Avatar, Badge, or Pill style."
 parent: Set Up Salesforce Indicators
 nav_order: 5
 has_children: false
+previous_url: "/docs/setup/item-extension/"
+previous_title: "The Indicator Item Extension"
+next_url: "/docs/setup/the-key/"
+next_title: "The Key"
 ---
 
 {% include reading-time.html %}
@@ -70,9 +74,7 @@ See [Badges and Pills](../best-practices/badges-and-pills.md) for when to use ea
 
 ## Next Steps
 
-* 🧭 **[Path 2](../guided-pathway/enhance-your-indicators.md) >** [Beyond the Record Page](../components/flows.md)
+* [Beyond the Record Page](../components/flows.md)
 * Use the New button to add a new [Indicator Item](indicator-item), and continue to add more Items
 * Use the New button to add a new [Indicator Bundle Item](indicator-bundle-item) to link the Bundle to the Item and add 🆕Actions to the Indicator
-* Check [The Key](the-key)
 * See [Build Glanceable Indicators](../best-practices/index.md) for more tips and tricks for placing the Indicator Bundles on the Page
-

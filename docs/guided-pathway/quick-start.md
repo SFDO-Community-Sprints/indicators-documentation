@@ -4,6 +4,10 @@ title: "Quick Start: Your First Bundle"
 parent: Your Path to Success
 nav_order: 5
 has_children: false
+previous_url: "/docs/guided-pathway/contribute-to-indicators/"
+previous_title: "Path 3 > Help Build Indicators"
+next_url: "/docs/philosophy/"
+next_title: "Why Salesforce Indicators"
 ---
 
 ## Quick Start: Your First Bundle
@@ -31,5 +35,5 @@ That's a complete, working Indicator. From here:
 
 ## Related Content
 
-🧭 **[Path 1](../guided-pathway/new-to-indicators.md) >**  [Preview a Recipe](../recipes/share.md) in your org
+* [Preview a Recipe](../recipes/share.md) in your org
 * [Setup Salesforce Indicators](../setup/index.md)

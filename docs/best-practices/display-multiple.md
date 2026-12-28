@@ -5,6 +5,10 @@ summary: "Showing several icons at once from a single field."
 parent: Build Glanceable Indicators
 nav_order: 70
 has_children: false
+previous_url: "/docs/best-practices/accessibility-tips/"
+previous_title: "Accessibility Tips"
+next_url: "/docs/best-practices/actions/"
+next_title: "About Indicator Actions"
 ---
 
 {% include reading-time.html %}

@@ -4,6 +4,10 @@ summary: "The Lightning Web Components users see, and how they fit together."
 parent: Architecture & Technical Documentation
 nav_order: 3
 has_children: false
+previous_url: "/docs/technical-documentation/apex-classes/"
+previous_title: "Apex Classes"
+next_url: "/docs/technical-documentation/permissions-explained/"
+next_title: "Permissions Explained"
 ---
 
 {% include reading-time.html %}
@@ -70,4 +74,3 @@ The image/avatar depicting a field value used by the Indicator Bundle and the In
 >This page needs more details, more images, and links to the code. 
 
 **Contributed by** [Tim Schug](https://github.com/tschug){: target="_blank"}
-

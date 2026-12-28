@@ -5,6 +5,10 @@ title: Flow Components
 summary: "Using Indicator Bundles and single Indicators inside a Flow Screen."
 nav_order: 2
 has_children: false
+previous_url: "/docs/components/bundle/"
+previous_title: "Indicator Bundle"
+next_url: "/docs/components/experience-cloud/"
+next_title: "Experience Cloud Components"
 ---
 
 {% include reading-time.html %}
@@ -70,4 +74,3 @@ This example is set up to show the Indicators that are displayed based on the va
 >In Progress
 >
 >Add more screen shots and tips for using Indicators in Flow.
-

@@ -4,6 +4,10 @@ title: Your Path to Success
 nav_order: 4
 has_children: true
 has_toc: false
+previous_url: "/"
+previous_title: "Home"
+next_url: "/docs/guided-pathway/new-to-indicators/"
+next_title: "Path 1 > New to Indicators"
 ---
 
 {% include reading-time.html %}

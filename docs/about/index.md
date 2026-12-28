@@ -2,6 +2,10 @@
 title: About Salesforce Indicators
 nav_order: 120
 has_children: true
+previous_url: "/docs/technical-documentation/known-issues/"
+previous_title: "Known Issues"
+next_url: "/docs/about/brag-book/"
+next_title: "Salesforce Indicators Brag Book"
 ---
 
 {% include reading-time.html %}
@@ -76,4 +80,3 @@ Please login to the Trailblazer Community and post your question to the  [Trailb
 
 ## Attribution
 * Icon for the Lightning Bundle and Indicator List Component made by itim2101 from www.flaticon.com
-

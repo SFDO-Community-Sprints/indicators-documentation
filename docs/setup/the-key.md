@@ -5,6 +5,10 @@ summary: "A legend for your Indicators, and a shortcut to their setup."
 parent: Set Up Salesforce Indicators
 nav_order: 6
 has_children: false
+previous_url: "/docs/setup/add-to-lightning-page/"
+previous_title: "Add the Bundle to the Lightning Page"
+next_url: "/docs/best-practices/"
+next_title: "Build Glanceable Indicators"
 ---
 
 {% include step-progress.html parent="Set Up Salesforce Indicators" max_steps=6 %}
@@ -32,9 +36,4 @@ The Key is a multi purpose component that has three main uses:
 This example show a Bundle with two Indicator Items. The first is a simple item. The second is an item with one extension. Every icon comes with its own legend, so users are never left guessing what a color means:
 
 ![The Indicator Key showing a bundle's icons and their meaning](/docs/images/setup/TheKey.png){: width="800"}
-
-## Related Pages
-
-* See [Build Glanceable Indicators](../best-practices/index.md) for more tips and tricks on using The Key.  
-
 

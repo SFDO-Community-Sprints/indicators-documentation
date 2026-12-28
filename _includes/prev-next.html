@@ -1,0 +1,53 @@
+{%- comment -%}
+Previous/Next page links for the bottom of a page. Auto-included on every
+page, below Page Index, by _layouts/default.html, which calls this with
+page.previous_url / page.previous_title / page.next_url / page.next_title
+(plus the two no_external_icon flags below) - so to add/change/remove
+Previous or Next on a given page, set those fields in ITS OWN front matter,
+not by adding an {% include %} call in the page body:
+
+  ---
+  previous_url: "/docs/install/"
+  previous_title: "Install Salesforce Indicators"
+  next_url: "/docs/getting-started/"
+  next_title: "Getting Started with Salesforce Indicators"
+  ---
+
+Pass whichever side(s) apply - the first page in a sequence just omits
+previous_url/previous_title; the last page omits next_url/next_title. A page
+with neither field renders nothing (the default layout's call is a no-op).
+
+If a side's url is an external link (e.g. the AppExchange listing), the
+site-wide external-link icon will attach itself to that box. Add
+previous_no_external_icon: true or next_no_external_icon: true to the same
+front matter to suppress it on just that one link, without affecting the
+external-link icon anywhere else.
+
+(This file can still be called directly with explicit include params, e.g.
+from a page that isn't using the default layout - the logic below doesn't
+care whether previous_url etc. came from `page.` or a literal include param.)
+{%- endcomment -%}
+{% if include.previous_url or include.next_url %}
+<nav class="prev-next-nav" aria-label="Page navigation">
+  {% if include.previous_url %}
+  <a class="prev-next-link prev-next-link-prev{% if include.previous_no_external_icon %} prev-next-no-external-icon{% endif %}" href="{{ include.previous_url | relative_url }}">
+    <span class="prev-next-text">
+      <span class="prev-next-label">Previous</span>
+      <span class="prev-next-title">{{ include.previous_title }}</span>
+    </span>
+  </a>
+  {% else %}
+  <span class="prev-next-spacer"></span>
+  {% endif %}
+  {% if include.next_url %}
+  <a class="prev-next-link prev-next-link-next{% if include.next_no_external_icon %} prev-next-no-external-icon{% endif %}" href="{{ include.next_url | relative_url }}">
+    <span class="prev-next-text">
+      <span class="prev-next-label">Next</span>
+      <span class="prev-next-title">{{ include.next_title }}</span>
+    </span>
+  </a>
+  {% else %}
+  <span class="prev-next-spacer"></span>
+  {% endif %}
+</nav>
+{% endif %}

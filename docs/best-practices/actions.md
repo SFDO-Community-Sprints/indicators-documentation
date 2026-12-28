@@ -5,6 +5,10 @@ summary: "Turning an Indicator into something users can click."
 parent: Build Glanceable Indicators
 nav_order: 80
 has_children: false
+previous_url: "/docs/best-practices/display-multiple/"
+previous_title: "Display Multiple Tips"
+next_url: "/docs/best-practices/slds2/"
+next_title: "SLDS1 and SLDS2"
 ---
 
 {% include reading-time.html %}
@@ -201,8 +205,4 @@ After saving, refresh the Case record page (a full refresh is needed since an ac
 ## Related Content
 {: .no_toc }
 
-* 🧭 **[Path 2](../guided-pathway/enhance-your-indicators.md) >** [Date Ranges](../setup/item-extension.md#text-or-date-value)
-
-
-
-
+* [Date Ranges](../setup/item-extension.md#text-or-date-value)

@@ -5,6 +5,10 @@ title: Other Solutions to Enhance your Salesforce Org
 summary: "Reviews of other apps that decorate and enhance your Lightning pages."
 nav_order: 100
 has_children: false
+previous_url: "/docs/components/experience-cloud/"
+previous_title: "Experience Cloud Components"
+next_url: "/docs/technical-documentation/"
+next_title: "Architecture & Technical Documentation"
 ---
 
 ## Other Solutions to Enhance your Salesforce Org
@@ -28,4 +32,3 @@ Reviews of other components that allow you to decorate and enhance your Lightnin
 
 ## Declarative Lookup Rollup Summary (Salesforce Open Source Commons)
 * [DLRS](https://install.salesforce.org/products/dlrs/latest){:target="_blank"} - a sustainable open source community application that provides an admin-friendly declarative interface to generate and manage cross-object rollup summaries in your Salesforce org. Install this to create cross-object rollup summaries that you can create indicators against.
-

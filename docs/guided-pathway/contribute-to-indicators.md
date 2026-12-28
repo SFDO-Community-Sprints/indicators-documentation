@@ -4,6 +4,10 @@ title: "Path 3 > Help Build Indicators"
 parent: Your Path to Success
 nav_order: 3
 has_children: false
+previous_url: "/docs/guided-pathway/enhance-your-indicators/"
+previous_title: "Path 2 > Enhance your Indicators"
+next_url: "/docs/guided-pathway/quick-start/"
+next_title: "Quick Start: Your First Bundle"
 ---
 
 ## Path 3 > Help Build Salesforce Indicators
@@ -37,4 +41,3 @@ If you're on this path because you got stuck somewhere as a new user, that's val
 > In Progress
 > 
 > We need more details on how to modify the documentation pages via a Pull Request.
-

@@ -5,6 +5,10 @@ parent: Architecture & Technical Documentation
 nav_order: 2
 has_children: false
 
+previous_url: "/docs/technical-documentation/data-model/"
+previous_title: "Data Model"
+next_url: "/docs/technical-documentation/lightning-web-components/"
+next_title: "Lightning Web Components"
 ---
 
 {% include reading-time.html %}
@@ -70,4 +74,3 @@ The `getNewCmdtUrls()` method is being used to return URLs for the CMDT objects 
 The `IndicatorListBundleSelector` is used to create a list of selectable Bundles on the property editor and it is also used to create a wrapper to display a list of selectable Bundles for one of the LWCs.
 
 **Contributed by** [Tim Schug](https://github.com/tschug){:target="_blank"}
-

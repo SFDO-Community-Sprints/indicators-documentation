@@ -4,6 +4,10 @@ title: Getting Ready to Contribute
 summary: "How to get set up to work with the Salesforce Indicators repo and app."
 nav_order: 5
 has_children: false
+previous_url: "/docs/FAQs/"
+previous_title: "FAQs"
+next_url: "/docs/about/sprints/"
+next_title: "Open Source Commons Sprints"
 ---
 
 {% include reading-time.html %}
@@ -80,6 +84,4 @@ We specifically need help in the following areas. Please make a post on our **Tr
 ## Related Content
 {: .no_toc }
 
-* 🧭 **[Path 3](../guided-pathway/contribute-to-indicators.md) >** [Contribute a Recipe](../recipes/recipe-template.md) or a page on this site. 
-
-
+* [Contribute a Recipe](../recipes/recipe-template.md) or a page on this site. 

@@ -5,6 +5,10 @@ summary: "The visual differences between the Salesforce themes, and Dark Mode."
 parent: Build Glanceable Indicators
 nav_order: 90
 has_children: false
+previous_url: "/docs/best-practices/actions/"
+previous_title: "About Indicator Actions"
+next_url: "/docs/components/"
+next_title: "Indicators Components"
 ---
 {% include reading-time.html %}
 
@@ -49,6 +53,3 @@ Remember, Dark Mode is in Beta, so keep checking that everything looks correct a
 {: .no_toc }
 
 * See [Build Glanceable Indicators > Gallery of Indicator Styles and Themes](index.md#gallery-of-indicator-styles-and-themes) for a gallery showing Avatars, Badges, and Pills across both SLDS1, SLDS2, and Dark Mode.
-
-
-

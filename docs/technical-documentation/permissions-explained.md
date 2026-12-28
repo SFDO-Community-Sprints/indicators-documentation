@@ -4,6 +4,10 @@ summary: "The Salesforce permissions needed to set up and view Indicators."
 parent: Architecture & Technical Documentation
 nav_order: 10
 has_children: false
+previous_url: "/docs/technical-documentation/lightning-web-components/"
+previous_title: "Lightning Web Components"
+next_url: "/docs/release-notes/"
+next_title: "Release Notes"
 ---
 
 ## Salesforce Permissions Needed
@@ -41,5 +45,3 @@ As Salesforce Indicators is a Custom Metadata driven Lighting Web Component, any
 
 * See [Install Salesforce Indicators](../install/) if you have not already installed Salesforce Indicators.
 * See [Setup Salesforce Indicators](../setup/) to get set up to use Salesforce Indicators.
-
-

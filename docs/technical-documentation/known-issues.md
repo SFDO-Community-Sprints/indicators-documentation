@@ -2,6 +2,10 @@
 title: Known Issues
 nav_order: 115
 has_children: false
+previous_url: "/docs/release-notes/"
+previous_title: "Release Notes"
+next_url: "/docs/about/"
+next_title: "About Salesforce Indicators"
 ---
 
 ## Salesforce Indicators Known Issues

@@ -5,6 +5,10 @@ summary: "Download and share Indicator Bundles and Items as JSON Recipe files."
 parent: Recipes and Examples
 nav_order: 1
 has_children: false
+previous_url: "/docs/recipes/find-a-recipe/"
+previous_title: "Find a Recipe"
+next_url: "/docs/recipes/recipe-template/"
+next_title: "Contribute a Recipe"
 ---
 
 # Sharing Indicators with Recipe Files
@@ -108,4 +112,4 @@ This whole page is a great candidate for a short worked example - take one of th
 
 ## Related Content
 
-🧭 **[Path 1](../guided-pathway/new-to-indicators.md) >** [Setup Salesforce Indicators](../setup/index.md)
+** [Setup Salesforce Indicators](../setup/index.md)

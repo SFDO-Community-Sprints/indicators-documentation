@@ -5,6 +5,10 @@ summary: "Add more icons for different field values, ranges, or date comparisons
 parent: Set Up Salesforce Indicators
 nav_order: 4
 has_children: false
+previous_url: "/docs/setup/indicator-bundle-item/"
+previous_title: "The Indicator Bundle Item"
+next_url: "/docs/setup/add-to-lightning-page/"
+next_title: "Add the Bundle to the Lightning Page"
 ---
 
 {% include reading-time.html %}
@@ -85,10 +89,9 @@ Extensions have many 🆕Validation Rules to try to make sure that every extensi
 * **Numeric fields need a Minimum** - On a numeric field (Number, Currency, Percent), **Minimum** is required. An Extension with only a **Maximum** is never evaluated, so set a Minimum even if you only care about an upper limit.
 * **Don't mix Minimum/Maximum with Text or Date Value** - Set either **Minimum** and/or **Maximum**, or **Match Operator** with a **Text or Date Value** - not a combination of both.
 
-## Related Content
+## Next Steps
 
-* 🧭 **[Path 2](../guided-pathway/enhance-your-indicators.md) >** [Badges and Pills](../best-practices/badges-and-pills.md)
+* [Badges and Pills](../best-practices/badges-and-pills.md)
 * Create more **Indicator Item Extensions** as needed.
 * Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key.md).
-* See [Field and Formuala Tips](../best-practices/field-and-formula-tips.md#tips-for-indicator-item-extension-numeric-and-date-ranges) for more tips on Text Values, Numeric Ranges, and Date Ranges.
-
+* See [Field and Formula Tips](../best-practices/field-and-formula-tips.md#tips-for-indicator-item-extension-numeric-and-date-ranges) for more tips on Text Values, Numeric Ranges, and Date Ranges.

@@ -2,6 +2,10 @@
 title: Architecture & Technical Documentation
 nav_order: 100
 has_children: true
+previous_url: "/docs/components/other-solutions/"
+previous_title: "Other Solutions to Enhance your Salesforce Org"
+next_url: "/docs/technical-documentation/data-model/"
+next_title: "Data Model"
 ---
 
 ## Architecture & Technical Documentation
@@ -17,4 +21,3 @@ How Salesforce Indicators is built, and what it needs to run.
 >IN PROGRESS
 >
 >We have an excellent team of developers that have worked on Indicators, but our technical documentation is lagging behind. We would love a developer with great LWC skills to run a GenAI over our code and do a PR with some more comprehensive technical documentation. 
-

@@ -1,8 +1,12 @@
 ---
 layout: default
 title: Install Salesforce Indicators
-nav_order: 30
+nav_order: 10
 has_children: false
+previous_url: "/docs/philosophy/"
+previous_title: "Why Salesforce Indicators"
+next_url: "/docs/recipes/"
+next_title: "Recipes and Examples"
 ---
 
 {% include reading-time.html %}
@@ -60,7 +64,5 @@ You are now ready to start setting up Salesforce Indicators for your org.
 
 # Related Content
 
-* 🧭 **[Path 1](../guided-pathway/new-to-indicators.md) >** [Quick Start](../guided-pathway/quick-start.md)
+* [Quick Start](../guided-pathway/quick-start.md)
 * [Set Up Salesforce Indicators](../setup) 
-
-

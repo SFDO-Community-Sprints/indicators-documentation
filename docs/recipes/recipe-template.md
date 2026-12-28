@@ -4,6 +4,10 @@ title: Contribute a Recipe
 summary: "How to write and submit a new Recipe file."
 parent: Recipes and Examples
 nav_order: 90
+previous_url: "/docs/recipes/share/"
+previous_title: "🆕Preview and Share Recipes"
+next_url: "/docs/recipes/examples/"
+next_title: "Indicators Examples and Ideas"
 ---
 
 # Contribute a Recipe
@@ -93,6 +97,4 @@ Keep `{: .contributed-by }` on its own line **directly below** the text, with no
 
 ## Related Content
 
-* 🧭 **[Path 3](../guided-pathway/contribute-to-indicators.md) >** [Join a Sprint](../about/sprints/index.md)
-
-
+* [Join a Sprint](../about/sprints/index.md)

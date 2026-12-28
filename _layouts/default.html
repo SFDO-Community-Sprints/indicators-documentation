@@ -1,0 +1,66 @@
+---
+layout: table_wrappers
+---
+{%- comment -%}
+Local override of just-the-docs' own _layouts/default.html. The ONLY change
+from the theme's upstream file is the addition of the prev-next.html include
+below, placed after components/children_nav.html (the "Page Index" list of
+child pages) so Previous/Next always renders at the very bottom of the page,
+below Page Index rather than above it.
+
+Pages opt in by setting previous_url/previous_title and/or next_url/next_title
+in their front matter (see _includes/prev-next.html for the full field list,
+including previous_no_external_icon/next_no_external_icon). Pages with
+neither field set render nothing extra - this override is a no-op for them.
+
+If just-the-docs changes its own default.html upstream, this file needs to be
+re-synced by hand (last synced against the just-the-docs `main` branch).
+{%- endcomment -%}
+
+<!DOCTYPE html>
+
+<html lang="{{ site.lang | default: 'en-US' }}">
+{% include head.html %}
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  {% include icons/icons.html %}
+  {% if page.nav_enabled == true %}
+    {% include components/sidebar.html %}
+  {% elsif layout.nav_enabled == true and page.nav_enabled == nil %}
+    {% include components/sidebar.html %}
+  {% elsif site.nav_enabled != false and layout.nav_enabled == nil and page.nav_enabled == nil %}
+    {% include components/sidebar.html %}
+  {% endif %}
+  <div class="main" id="top">
+    {% include components/header.html %}
+    <div class="main-content-wrap">
+      {% include components/breadcrumbs.html %}
+      <div id="main-content" class="main-content">
+        <main>
+          {% if site.heading_anchors != false %}
+            {% include vendor/anchor_headings.html html=content beforeHeading="true" anchorBody="<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><use xlink:href=\"#svg-link\"></use></svg>" anchorClass="anchor-heading" anchorAttrs="aria-labelledby=\"%html_id%\"" %}
+          {% else %}
+            {{ content }}
+          {% endif %}
+
+          {% if page.has_toc != false %}
+            {% include components/children_nav.html %}
+          {% endif %}
+
+          {% include prev-next.html
+             previous_url=page.previous_url previous_title=page.previous_title previous_no_external_icon=page.previous_no_external_icon
+             next_url=page.next_url next_title=page.next_title next_no_external_icon=page.next_no_external_icon %}
+        </main>
+        {% include components/footer.html %}
+      </div>
+    </div>
+    {% if site.search_enabled != false %}
+      {% include components/search_footer.html %}
+    {% endif %}
+  </div>
+
+  {% if site.mermaid %}
+    {% include components/mermaid.html %}
+  {% endif %}
+</body>
+</html>

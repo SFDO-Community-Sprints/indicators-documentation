@@ -5,6 +5,10 @@ summary: "Where to find icons and load them, and how to pick colors that work to
 parent: Build Glanceable Indicators
 nav_order: 10
 has_children: false
+previous_url: "/docs/best-practices/"
+previous_title: "Build Glanceable Indicators"
+next_url: "/docs/best-practices/badges-and-pills/"
+next_title: "Badges and Pills Tips and Colors"
 ---
 
 {% include reading-time.html %}
@@ -143,9 +147,4 @@ The following color values are valid:
 {: .no_toc }
 
 * See [Accessibility Tips](accessibility-tips.md) for ways to understand how your Users may see the colors you choose. 
-
-## Related Content
-{: .no_toc }
-
-* [Build Glanceable Indicators](index.md) for more tips and tricks.
 

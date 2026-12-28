@@ -852,6 +852,76 @@ html[data-theme="dark"] .setup-progress-title {
   color: #b0aab5;
 }
 
+/* Previous/Next page links (see _includes/prev-next.html) */
+.prev-next-nav {
+  display: flex;
+  gap: 1rem;
+  margin: 2.5rem 0 1rem;
+}
+.prev-next-link,
+.prev-next-spacer {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.prev-next-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d0d0d5;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+.prev-next-link:hover {
+  border-color: #aee6cf;
+}
+.prev-next-link-next {
+  justify-content: flex-end;
+  text-align: right;
+}
+.prev-next-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.prev-next-label {
+  font-size: 0.75rem;
+  color: #666;
+}
+.prev-next-title {
+  font-weight: 600;
+  color: inherit;
+}
+.prev-next-link-prev .prev-next-title::before {
+  content: "\00ab\0020";
+  font-weight: 700;
+}
+.prev-next-link-next .prev-next-title::after {
+  content: "\0020\00bb";
+  font-weight: 700;
+}
+
+/* Suppresses the site-wide external-link icon (see the `a[href*="//"]`
+   rule above) on one specific prev-next link - e.g. when "previous" or
+   "next" points off-site - without touching that icon anywhere else. */
+a.prev-next-link.prev-next-no-external-icon::after {
+  display: none !important;
+}
+a.prev-next-link.prev-next-no-external-icon {
+  padding-right: 1rem !important;
+}
+
+html[data-theme="dark"] .prev-next-link {
+  border-color: #44434d;
+}
+html[data-theme="dark"] .prev-next-link:hover {
+  border-color: #000;
+}
+html[data-theme="dark"] .prev-next-label {
+  color: #b0aab5;
+}
+
 /* Estimated reading time (see _includes/reading-time.html) */
 .reading-time {
   color: #666;

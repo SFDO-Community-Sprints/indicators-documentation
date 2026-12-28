@@ -2,6 +2,10 @@
 title: Build Glanceable Indicators
 nav_order: 45
 has_children: true
+previous_url: "/docs/setup/the-key/"
+previous_title: "The Key"
+next_url: "/docs/best-practices/icon-tips-and-colors/"
+next_title: "Icon Tips and Colors"
 ---
 
 {% include reading-time.html %}
@@ -205,7 +209,5 @@ All Images are using our standard Sample Indicators on Account. Click on the Ima
 ## Related Content
 {: .no_toc }
 
-* 🧭 **[Path 2](../guided-pathway/enhance-your-indicators.md) >** 🆕[Actions](actions.md) the one new feature people ask about most.
+* 🆕[Actions](actions.md) the one new feature people ask about most.
 * [Why Salesforce Indicators](../philosophy/index.md) for the thinking behind Indicators.
-
-

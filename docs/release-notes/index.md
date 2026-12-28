@@ -3,6 +3,10 @@ layout: default
 title: Release Notes
 nav_order: 110
 has_children: false
+previous_url: "/docs/technical-documentation/permissions-explained/"
+previous_title: "Permissions Explained"
+next_url: "/docs/technical-documentation/known-issues/"
+next_title: "Known Issues"
 ---
 
 ## Release Notes
@@ -13,6 +17,11 @@ Below are version release notes. Each release note will capture **Highlights** a
 {% include toc.html %}
 
 ## Release 0.5.0
+
+{: .note-title}
+>Version 0.5.0.4 (Beta)
+>
+>This release corresponds to the GitHub pre-release [beta/0.5.0.4](https://github.com/SFDO-Community/Salesforce-Indicators/releases/tag/beta%2F0.5.0.4), published 25 November 2026. Install from the beta track to get these features ahead of general availability.
 
 ### Upgrade Steps
 {: .no_toc }
@@ -79,6 +88,7 @@ Please contact us on our Trailblazer Community group if you experience any issue
 - [Field-Level Security was not being honored when Show when False or Blank was checked](https://github.com/SFDO-Community/Salesforce-Indicators/issues/214).
 - [The Setup Component on the Indicators Setup page is now width aware](https://github.com/SFDO-Community/Salesforce-Indicators/issues/176).
 - [The Parent field when adding a Bundle to the Page now works for Grandparent also](https://github.com/SFDO-Community/Salesforce-Indicators/issues/206).
+- [Hover Text was not retrieving the correct field value in some cases, eg the Billing Country icon on the Company Details LWC](https://github.com/SFDO-Community/Salesforce-Indicators/issues/209).
 
 ### Known Issues
 {: .no_toc }
@@ -90,7 +100,7 @@ Please contact us on our Trailblazer Community group if you experience any issue
 - **Badge/Pill icon centering:** Icons in Badges and Pills are not centered vertically, and items with an icon are taller than items without one. This is unfortunately built into the Lightning Component itself. 
 - **Experience Cloud icon CORS errors:** Some externally-hosted icons cause CORS errors in Experience Cloud sites (both standard and LWR). Upload the icon to your site's Static Resources or Content Assets instead.
 - **The Key** still states the Field Value will be visible if there is no **Hover Yext**. This is only correct if the **Show field value in popover when Hover Text is blank** is checked when adding the Bundle to the Lightning Record Page. 
-- **Boolean Values** don't show on Badges and Pills, ensure **Badge/Pill Text** and **Inverse Badge/Pill Text** are entered. 
+- **Boolean Values** don't show on Badges and Pills, ensure **Badge/Pill Text** and **Inverse Badge/Pill Text** are entered. See [#247](https://github.com/SFDO-Community/Salesforce-Indicators/issues/247). 
 - **Dotted Underlines on Indicators** No you have not done anything wrong if you don't see dotted underlines under your Indicators showing that there is a Popover, and your colleague does, even after you have tested it in multiple browsers... This is a feature of Windows touch screen devices, so users can tell that a touch input is available there. (whoever gets one of the new fancy touch screen macs, let us know!).
 
 We've added a full page of [Known Issues](../technical-documentation/known-issues.md) because our mate Claude was so very thorough when we built a full test automated test suite. 

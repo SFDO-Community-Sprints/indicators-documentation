@@ -4,6 +4,10 @@ title: "Path 1 > New to Indicators"
 parent: Your Path to Success
 nav_order: 1
 has_children: false
+previous_url: "/docs/guided-pathway/"
+previous_title: "Your Path to Success"
+next_url: "/docs/guided-pathway/enhance-your-indicators/"
+next_title: "Path 2 > Enhance your Indicators"
 ---
 
 ## Path 1 > New to Salesforce Indicators
@@ -38,8 +42,4 @@ See Indicators working before you build anything:
 
 ### 5. Setup
 * Now it's time to head to [Set Up Salesforce Indicators](../setup/index.md) for the full reference docs - Bundle, Item, Bundle Item, and Extensions.
-
-### Next
-
-Once a Bundle is live on a page and you've made a second one yourself without looking anything up, you're ready for [Path 2: Enhance your Indicators](enhance-your-indicators.md).
 
