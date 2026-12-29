@@ -91,8 +91,7 @@ _Serious business icons. Icons from https://icons8.com/_
   * **Cases in the last 60 Days** — a two-sided signal: too few cases can mean under-adoption, too many can mean the customer is struggling (DLRS rollup, with a scheduled recalculation so the count still refreshes even when no new Cases come in).
   * **Utilization** — actual vs. allowed usage of the product, surfaced as a percentage; flagged as a problem if still low more than 6 months after start date.
   * **Adoption** — breadth of user adoption across the account. Utilization and Adoption were calculated in a BI warehouse and brought into Salesforce via Informatica into a child "Utilization" object, then rolled up onto the Account with DLRS.
-  
-  He also added a **"No Longer At Risk Reason"** text field, so a rep could explain away a false-positive flag and exclude it from exception reports.
+  * He also added a **"No Longer At Risk Reason"** text field, so a rep could explain away a false-positive flag and exclude it from exception reports.
 
 ## Common Indicators by Object
 
