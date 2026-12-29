@@ -50,12 +50,11 @@ We need to update Metadeploy to the latest solution, after we work out where it 
 1. Ensure you have VSCode set up. 
     * [Trailhead: Set Up Your Workspace and Install Developer Tools](https://trailhead.salesforce.com/content/learn/trails/set-up-your-workspace-and-install-developer-tools){:target="_blank"}
 1. Ensure you have a good knowledge of [Cumulus CI for Scratch Orgs](https://cumulusci.readthedocs.io/en/stable/scratch-orgs.html){:target="_blank"} before asking to work on development of Indicators. 
-    * [Trailhead: Build Applications with CumulusCI](https://trailhead.salesforce.com/content/learn/trails/build-applications-with-cumulusci){:target="_blank"}
 1. [Clone the repo](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators){:target="_blank"} to your local environment. Ensure you use the `Main` branch
 1. Create a Scratch Org.
     * [Trailhead: Build Apps Together with Package Development](https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started){:target="_blank"}
 1. Optionally install NPSP (not needed for development though).
-    * [Trailhead: Install Nonprofit Success Pack (NPSP) into a Trailhead Playground](https://trailhead.salesforce.com/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground){:target="_blank"}
+    * [Trailhead: Set up a Dev Org with Nonprofit Success Pack installed](https://trailhead.salesforce.com/promo/orgs/learn-nonprofit-success-pack-on-trailhead){:target="_blank"}
 1. Deploy the repo into your Scratch Org.
     * Include the Samples setup and data ([Unpackaged Folder](https://github.com/SFDO-Community/Salesforce-Indicators/tree/main/unpackaged)) in your deployment.
     * Assign the Permission Set *Indicators Setup Access* to your Salesforce Administrator user - this will show the Indicators Setup Tab for your user.
@@ -67,7 +66,7 @@ We need to update Metadeploy to the latest solution, after we work out where it 
 
 ### Take it further 
 {: .no_toc }
-We specifically need help in the following areas. Please make a post on our **Trailblazer Community Group** if you have any specific ideas or expertise in these areas. 
+We specifically need help in the following areas. Please make a post on our **Trailblazer Community Slack Channel** if you have any specific ideas or expertise in these areas. 
 * **The Key** With all our new features, our excellent component The Key needs some love.
 * **Our Documentation** For an app built around helping users get the key information they need to know at-a-glance, and in a very visual and colorful way, this site is seriously lacking visuals. The possibilities with Indicators are endless, so we need help to produce some compelling and real use-cases of Indicators.
 * **Our Video Library** - we've done a few [Videos](../indicators-videos) over the years but they are mostly out of date now, and don't showcase the newest features. 

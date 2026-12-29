@@ -2,6 +2,9 @@
 title: About Salesforce Indicators
 nav_order: 120
 has_children: true
+redirect_from:
+  - /docs/getting-involved/how-to-volunteer/
+  - /docs/about/how-to-volunteer/
 previous_url: "/docs/technical-documentation/known-issues/"
 previous_title: "Known Issues"
 next_url: "/docs/about/brag-book/"
@@ -24,21 +27,21 @@ Collaborating, creating, and sharing solutions for the purpose of helping others
 
 Since 2015, over 2000+ global community members have participated, contributing hundreds of resources and solutions. 
 
-Contributors in the program form lasting connections and learn new skills while they volunteer their time collaborating, creating, and sharing solutions for the purpose of helping other Nonprofits and schools see more value in using Salesforce. A variety of solutions like Grassroots Mobile Survey have been launched from the program, for example over 70 informative [how-to youtube videos](https://www.youtube.com/channel/UC8kDDLRZzDdOBS24al99Kag/videos){:target="_blank"} that have received over 275,000 views, [reporting and dashboards](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Reports_Workbook.htm&type=5){:target="_blank"} in the Nonprofit Success Pack, to platform applications like the [Outbound Funds Module](https://appexchange.salesforce.com/listingDetail?listingId=a0N3u00000OMYvzEAH&tab=e){:target="_blank"} which is now a vital part of the Salesforce for Nonprofits product offering.
+Contributors in the program form lasting connections and learn new skills while they volunteer their time collaborating, creating, and sharing solutions for the purpose of helping other Nonprofits and schools see more value in using Salesforce. A variety of solutions like Grassroots Mobile Survey have been launched from the program, for example over 70 informative [how-to youtube videos](https://www.youtube.com/channel/UC8kDDLRZzDdOBS24al99Kag/videos){:target="_blank"} that have received over 275,000 views, [reporting and dashboards](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Reports_Workbook.htm&type=5){:target="_blank"} in the Nonprofit Success Pack, to platform applications like the [Declarative Lookup Rollup Summaries](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3000000B45gWEAR){:target="_blank"} which is now a vital Salesforce app for so many Admins.
 
 ## Since Salesforce Indicators is built by the Community, how can I suggest new features?
 
-Salesforce Indicators is an open source solution, built by the community, for the community through [The Commons](https://sfdo-community-sprints.github.io/){:target="_blank"} program. They are always looking for new ideas to make the solution as useful for those using it as possible. Share your feedback and ideas in the [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"}, managed by the volunteer team. 
+Salesforce Indicators is an open source solution, built by the community, for the community through [The Commons](https://sfdo-community-sprints.github.io/){:target="_blank"} program. They are always looking for new ideas to make the solution as useful for those using it as possible. Share your feedback and ideas in the [Trailblazer Slack Channel](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"} (Click the button to **View In Slack**), managed by the volunteer team. 
 
 ## How can I share my skills and contribute to Salesforce Indicators?
 
 Salesforce Indicators is an open source solution, built by the community for the community through [The Commons](https://sfdo-community-sprints.github.io/){:target="_blank"} program. They’re always welcoming new volunteers to help them manage the solution and the day-to-day tasks on the team, and participate at regular team meetings (virtual), and in their team Slack channel. All Commons teams, including Salesforce Indicators, need a variety of roles and skills to be successful, including developers, documentation writers, marketing and promotion, project management, and much more! 
 
-To volunteer, you can reach out to the team at our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"}, participate at an [upcoming Community Sprint event](https://sfdo-community-sprints.github.io/docs/sprints/){:target="_blank"} and sign up for the Salesforce Indicators team, or [contribute as a developer](../about/getting-ready-to-contribute.md).
+To volunteer, you can reach out to the team at our [Slack Channel](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"} (click the button to **View in Slack**), participate at an [upcoming Community Sprint event](https://sfdo-community-sprints.github.io/docs/sprints/){:target="_blank"} and sign up for the Salesforce Indicators team, or [contribute as a developer](../about/getting-ready-to-contribute.md).
 
 ## Support
 
-Please login to the Trailblazer Community and post your question to the  [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"}. Community volunteer maintainers of this application and Salesforce.org Commons Program team members actively monitor every post. [Existing Issues](https://github.com/SFDO-Community/Salesforce-Indicators/issues) are tracked in GitHub.
+Please login to the Trailblazer Community and post your question to the  [Trailblazer Slack Channel](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC){:target="_blank"} (Click the button to **View in Slack**). Community volunteer maintainers of this application and Salesforce.org Commons Program team members actively monitor every post. [Existing Issues](https://github.com/SFDO-Community/Salesforce-Indicators/issues) are tracked in GitHub.
 
 ## History of the Indicators Component
 

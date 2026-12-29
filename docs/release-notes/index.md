@@ -16,12 +16,12 @@ Below are version release notes. Each release note will capture **Highlights** a
 
 {% include toc.html %}
 
-## Release 0.5.0
+## Release 0.0.6
 
 {: .note-title}
->Version 0.5.0.4 (Beta)
+>Version 0.6 
 >
->This release corresponds to the GitHub pre-release [beta/0.5.0.4](https://github.com/SFDO-Community/Salesforce-Indicators/releases/tag/beta%2F0.5.0.4), published 25 November 2026. Install from the beta track to get these features ahead of general availability.
+>Version 0.5.0.5 has all the features listed below. Version 0.6.0.1 has modifications to the release package that removes the Samples and Training Indicators as the new Preview functionality can allow Admins to see how Indicators will look in their own org. Sample Indicators can still be installed in a Sandbox or Dev Org. 
 
 ### Upgrade Steps
 {: .no_toc }
@@ -40,13 +40,13 @@ Below are version release notes. Each release note will capture **Highlights** a
 >
 >There are so many new features in this release, we have added a page [Indicators Navigator](../setup/indicators-navigator.md) where you can see at-a-glance, where each new and existing feature sits within the Setup of Salesforce Indicators. 
 
-- The Indicator Bundle can now display as **Avatar, Badges or Pills**. Avatar is the original icon style, [Badges, or Pills](../setup/add-to-lightning-page/index.md#indicator-style) can now set with the new **Indicator Style** property when adding the Bundle to the Lightning Record Page. 
+- The Indicator Bundle can now display as **Avatar, Badges or Pills**. Avatar is the original icon style, [Badges, or Pills](../setup/add-to-lightning-page/index.md#indicator-style) can now be set with the new **Indicator Style** property when adding the Bundle to the Lightning Record Page. 
 - **Indicators are now clickable!** Set up an [Action](../best-practices/actions.md) on an **Indicator Bundle Item** to open a URL, a Report, another record, a Quick Action, or launch a Screen Flow when the Indicator is clicked. Merge fields are supported in the Action Target, so you can build URLs or Flow parameters from the record's own data. 
 - **Indicator Item Extensions** now support [Date Ranges](../setup/item-extension.md), using standard Salesforce Date Literals (eg `THIS_YEAR`) to control when an icon displays.
 - To help with accessibility, we have now enabled the **Hover Text to display as a Popover**. This allows the Hover Text to be available on Mobile also. A tooltip is shown when you hover over the icon for longer than a second or two - the tooltip shows the name of the Indicator Item. The tooltip helps screen readers know what is on the screen. 
 - **Hover Text** can now show [Field Values](../setup/indicator-item/#indicator-item-fields) using the _Merge Syntax_ (eg `{!Name}` `{!Industry}`), and field values show up as formatted to match what the User sees. 
 - Utility Icons can have their **Foreground color overridden** even in SLDS2 - see [Icon Tips](../best-practices/icon-tips.md). Unfortunately Utility backgrounds don't override and standard icons still can't be overridden in SLDS2 at all, but there is a new feature in Developer Preview in Winter '27 that allows component level styling hooks in SLDS2. _Come join us to build this new feature_. 
-- The **Indicator Bundle is now available Experience Cloud**, on Record Pages (Beta). See [Experience Cloud](../components/experience-cloud.md)
+- The **Indicator Bundle is now available on Experience Cloud**, on Record Pages (Beta). See [Experience Cloud](../components/experience-cloud.md)
 - The **Indicator Bundle is now available as a Flow Component**, in addition to the existing single Indicator Item Flow component (Beta). See [Flow component](../components/flows.md).
 - You can now **Preview a Recipe** directly in your org, and **Share a Recipe** with this documentation site, or with other Salesforce Admins. This feature is a game-changer - see [Preview and Share a Recipe](../recipes/share.md)
 - There is now a **Refresh Button on The Key**, so Admins can refresh a Bundle while making changes without refreshing the whole page. 
@@ -63,7 +63,7 @@ Below are version release notes. Each release note will capture **Highlights** a
 ### Breaking Changes
 {: .no_toc }
 
-Some of these are tiny, but our mate Claude was so very thorough when we built a full test automated test suite.
+Some of these are tiny, but our mate Claude was so very thorough when we built a full test automated test suite:
 
 * We’ve implemented some new validation rules to ensure that Indicators display correctly. If you modify an existing Indicator Item or Indicator Item Extension, the new validation rule may fire. The main VRs are:
   * Including a fallback icon if you use an Image for the icon (use `standard:default` or the Object's icon `standard:account` if you can't decide).
@@ -79,7 +79,7 @@ Some of these are tiny, but our mate Claude was so very thorough when we built a
 * Depending on your Indicator configuration, you may see an Indicator with the `standard:default` icon. This is due to the new Validation Rules because something has been mis-configured, eg **Display when False or Blank** is checked, but no Icon entered. 
 * We’ve made a change to the Priority value on Indicator Item Extension - this is only affected when there is no **Priority** value entered, or two **Priority** values are the same on one Indicator Item. Previously the order was **Priority** then **Label** (Z-A), now it is **Priority** then **Label** (A-Z). Please check that all Indicator Item Extensions have a Priority. 
 
-Please contact us on our Trailblazer Community group if you experience any issues with this new release.
+Please contact us on our Slack Channel if you experience any issues with this new release.
 
 ### Bug Fixes/Requests Closed
 {: .no_toc }
@@ -111,6 +111,7 @@ We've added a full page of [Known Issues](../technical-documentation/known-issue
 * Added a [Recipe finder](../recipes/find-a-recipe.md), and tidied up individual Recipes. Thanks to [DLRS](https://sfdo-community-sprints.github.io/DLRS-Documentation/){:target="_blank"} for leading the charge on the Recipes idea. 
 * Added JSON to each Recipe to use in our [Indicators Preview](../recipes/share.md) functionality so you can see each Recipe in your own Org. 
 * Added [Guided Pathway](../guided-pathway/index.md) to help Admins new to Indicators get started.
+* Added Next and Previous links at the bottom of each page to navigate through the Help Docs. 
 * Added [Indicators Feature Navigator](../setup/index.md#indicators-feature-navigator) to help you find the docs for any of the Salesforce Indicators Features.  
 * Added enhancements like Reading Time, and a colored indicator to show how far through the page you are. 
 * Added some great mermaid graphics to explain the relationships between the CMDT Objects. 

@@ -84,7 +84,15 @@ _Serious business icons. Icons from https://icons8.com/_
 
 * Should this Contact exist? (eg has no valid information)
 
-* Anything from [this blog post](https://dandonin.com/2017/07/06/customer-account-health-indicators/){:target="_blank"}
+* **Account Health Indicators** — ideas from Dan Donin's 2017 blog post (no longer active) *"Customer Account Health Indicators"* (written up after a conversation with a Customer Success Manager about how he tracked which accounts needed attention):
+  * **Active Contacts with a Key Role** — flag an account with zero active Contacts marked with a Key Role. Built with a [DLRS](https://sfdo-community-sprints.github.io/DLRS-Documentation/){:target="_blank"} rollup count feeding a formula field (checkbox-style: true when the count is 0).
+  * **Days Since Last Activity Logged** — flag no logged activity in 90+ days, so the account team is prompted to reach out at least quarterly. Built with Process Builder stamping the most recent Activity Date onto the Account, specifically excluding activity created or owned by automated systems (marketing automation, sales engagement tools) so it only reflects real human contact.
+  * **Escalated Cases in the last 90 Days** — flag too many Escalated Cases in that window (DLRS rollup).
+  * **Cases in the last 60 Days** — a two-sided signal: too few cases can mean under-adoption, too many can mean the customer is struggling (DLRS rollup, with a scheduled recalculation so the count still refreshes even when no new Cases come in).
+  * **Utilization** — actual vs. allowed usage of the product, surfaced as a percentage; flagged as a problem if still low more than 6 months after start date.
+  * **Adoption** — breadth of user adoption across the account. Utilization and Adoption were calculated in a BI warehouse and brought into Salesforce via Informatica into a child "Utilization" object, then rolled up onto the Account with DLRS.
+  
+  He also added a **"No Longer At Risk Reason"** text field, so a rep could explain away a false-positive flag and exclude it from exception reports.
 
 ## Common Indicators by Object
 

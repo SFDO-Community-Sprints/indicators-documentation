@@ -13,14 +13,14 @@ next_title: "Icon Tips and Colors"
 # Earning the Glance: Reasons, Display, and Actions
 {: .no_toc }
 
+Indicators give users an at-a-glance read on a record - the things they'd otherwise have to scan through all the fields on the page, scroll related lists, or run reports to find out. 
+
+This section is all about all the tips, tricks, best practices, and gotchas we've learned over the past few years of using Salesforce Indicators. 
+
 {: .tip-title}
 >Looking for the philosophy behind Indicators?
 >
 >This page is a decision guide - which category, which display style, which actions pattern. For the "why does this exist at all" thinking behind it, see [Why Salesforce Indicators](../philosophy/index.md).
-
-Indicators give users an at-a-glance read on a record - the things they'd otherwise have to scan through all the fields on the page, scroll related lists, or run reports to find out. 
-
-This section is all about all the tips, tricks, best practices, and gotchas we've learned over the past few years of using Salesforce Indicators. 
 
 {% include toc.html %}
 

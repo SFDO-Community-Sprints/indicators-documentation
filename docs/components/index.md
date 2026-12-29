@@ -64,7 +64,7 @@ A completely configurable single Indicator in the Pill style.
 {: .new-title}
 >🆕 Indicator Bundle for Experience Cloud
 >
->The Indicator Bundle is now available on Experience Cloud pages. This component is in **Beta**, so please add any comments or thoughts on our [Trailblazer Community Group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4){:target="_blank"}.
+>The Indicator Bundle is now available on Experience Cloud pages. This component is in **Beta**, so please add any comments or thoughts on our [Trailblazer Slack Channel](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4){:target="_blank"} (Click the button to **View in Slack**).
 
 ## But Wait! There's More!
 However, we are not stopping there. We have exciting new Components coming soon...
