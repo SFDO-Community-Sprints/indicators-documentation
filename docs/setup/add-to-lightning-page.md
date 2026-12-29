@@ -18,7 +18,7 @@ next_title: "The Key"
 ## Add the Bundle to the Lightning Page
 {: .no_toc }
 
-The [Indicator Bundle](indicator-bundle) is added to the Lightning Record Page. You can have as many **Indicator Bundles** on Lightning Record Pages as needed. 
+The [Indicator Bundle](indicator-bundle.md) is added to the Lightning Record Page. You can have as many **Indicator Bundles** on Lightning Record Pages as needed. 
 
 {: .new-title}
 >🆕 Indicator Style
@@ -75,6 +75,6 @@ See [Badges and Pills](../best-practices/badges-and-pills.md) for when to use ea
 ## Next Steps
 
 * [Beyond the Record Page](../components/flows.md)
-* Use the New button to add a new [Indicator Item](indicator-item), and continue to add more Items
-* Use the New button to add a new [Indicator Bundle Item](indicator-bundle-item) to link the Bundle to the Item and add 🆕Actions to the Indicator
+* Use the New button to add a new [Indicator Item](indicator-item.md), and continue to add more Items
+* Use the New button to add a new [Indicator Bundle Item](indicator-bundle-item.md) to link the Bundle to the Item and add 🆕Actions to the Indicator
 * See [Build Glanceable Indicators](../best-practices/index.md) for more tips and tricks for placing the Indicator Bundles on the Page

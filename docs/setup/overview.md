@@ -14,7 +14,7 @@ next_title: "The Indicator Bundle"
 
 ## Setup Overview
 
-See [Install Salesforce Indicators](../install/) if you have not already installed Salesforce Indicators.
+See [Install Salesforce Indicators](/docs/install/) if you have not already installed Salesforce Indicators.
 
 ## 1. Design your Salesforce Indicators model
 
@@ -31,7 +31,7 @@ See [Install Salesforce Indicators](../install/) if you have not already install
 
 ## 3. Set up your Indicator Bundle
 
-* Use the **New** button to add a new [Indicator Bundle](indicator-bundle).
+* Use the **New** button to add a new [Indicator Bundle](indicator-bundle.md).
 
 {: .tip-title}
 >Stuck?
@@ -45,16 +45,16 @@ See [Install Salesforce Indicators](../install/) if you have not already install
 
 ## 5. Add your Indicator Item/s
 
-* Use the *New* button to add a new [Indicator Item](indicator-item), and continue to add more Items.
+* Use the *New* button to add a new [Indicator Item](indicator-item.md), and continue to add more Items.
 
 ## 6. Add your Indicator Bundle Item
 
-* Use the *New* button to add a new [Indicator Bundle Item](indicator-bundle-item) to link the Bundle to the Item.
+* Use the *New* button to add a new [Indicator Bundle Item](indicator-bundle-item.md) to link the Bundle to the Item.
 
 ## 7. Review the Page and The Key
 
 * Now refresh the Lightning Record Page, and see the Indicators you have just created. 
-* Review [The Key](the-key) and make any adjustments to improve the user experience.
+* Review [The Key](the-key.md) and make any adjustments to improve the user experience.
 
 ## 8. Using Indicator Item Extensions
 
@@ -62,9 +62,9 @@ See [Install Salesforce Indicators](../install/) if you have not already install
 >Start Slowly!
 >
 > Start using the Salesforce Indicator Bundles, Items and Item Bundles first before moving on to Indicator Item Extensions.
-> Once you are comfortable with the basic Salesforce Indicator set up process, use the *New* button to add a new [Indicator Item Extension](item-extension) to an existing Indicator.
+> Once you are comfortable with the basic Salesforce Indicator set up process, use the *New* button to add a new [Indicator Item Extension](item-extension.md) to an existing Indicator.
 
 ## Related Pages
 
-* See [Build Glanceable Indicators](../best-practices/) for how to enhance your Indicators to really work for your Users. 
+* See [Build Glanceable Indicators](/docs/best-practices/) for how to enhance your Indicators to really work for your Users. 
 * See [Architecture & Technical Documentation](../technical-documentation/index.md) if you want to delve into how Salesforce Indicators is built. 

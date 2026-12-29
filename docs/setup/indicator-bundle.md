@@ -15,7 +15,7 @@ next_title: "The Indicator Item"
 
 {% include step-progress.html parent="Set Up Salesforce Indicators" max_steps=6 %}
 
-See [Install Salesforce Indicators](../install/) if you have not already installed Salesforce Indicators.
+See [Install Salesforce Indicators](/docs/install/) if you have not already installed Salesforce Indicators.
 
 {% include erd-diagram.html focus="b" %}
 
@@ -76,8 +76,8 @@ See [Build Glanceable Indicators](../best-practices/index.md) for more design ti
 
 ## Next Steps
 
-* Use the New button to add a new [Indicator Item](indicator-item), and continue to add more Items
-* Use the New button to add a new [Indicator Bundle Item](indicator-bundle-item) to link the Bundle to the Item
-* Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key)
-* Optionally use the **New** button to add a new [Indicator Item Extension](item-extension) to an existing Item
+* Use the New button to add a new [Indicator Item](indicator-item.md), and continue to add more Items
+* Use the New button to add a new [Indicator Bundle Item](indicator-bundle-item.md) to link the Bundle to the Item
+* Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key.md)
+* Optionally use the **New** button to add a new [Indicator Item Extension](item-extension.md) to an existing Item
 * Watch the 🎥 [Setup Video](https://www.youtube.com/watch?v=f76BGw0H2kg){:target="_blank"} for more details on how to setup Salesforce Indicators.

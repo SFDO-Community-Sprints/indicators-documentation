@@ -4,94 +4,100 @@ View the Documentation at https://sfdo-community-sprints.github.io/indicators-do
 
 You are welcome to submit a pull request to update this documentations site. 
 
-The Salesforce Indicators appliation repo is at https://github.com/SFDO-Community/Salesforce-Indicators
+The Salesforce Indicators application repo is at https://github.com/SFDO-Community/Salesforce-Indicators
 
 ## Site Structure
 
 ```
 Home (/)
+├── Your Path to Success (docs/guided-pathway/)
+│   ├── Path 1 > New to Indicators (docs/guided-pathway/new-to-indicators/)
+│   ├── Path 2 > Enhance your Indicators (docs/guided-pathway/enhance-your-indicators/)
+│   ├── Path 3 > Help Build Indicators (docs/guided-pathway/contribute-to-indicators/)
+│   └── Quick Start: Your First Bundle (docs/guided-pathway/quick-start/)
+├── Why Salesforce Indicators (docs/philosophy/)
 ├── Install Salesforce Indicators (docs/install/)
-├── Getting Started with Salesforce Indicators (docs/getting-started/)
-│   └── Set Up Salesforce Indicators (docs/setup/)
-│       ├── The Indicator Bundle (docs/setup/indicator-bundle/)
-│       ├── The Indicator Item (docs/setup/indicator-item/)
-│       │   ├── Icon Tips (docs/setup/indicator-item/icon-tips/)
-│       │   └── Icon Colors (docs/setup/indicator-item/icon-colors/)
-│       ├── The Indicator Bundle Item (docs/setup/indicator-bundle-item/)
-│       ├── The Indicator Item Extension (docs/setup/item-extension/)
-│       ├── Add the Bundle to the Lightning Page (docs/setup/add-to-lightning-page/)
-│       ├── The Key (docs/setup/the-key/)
-│       └── Indicators in Flow (docs/setup/indicator-flow/)
-├── Components (docs/components/)
-│   ├── Indicator List (docs/components/indicator-list/)
+├── Recipes and Examples (docs/recipes/)
+│   ├── Find a Recipe (docs/recipes/find-a-recipe/)
+│   ├── 🆕 Preview and Share Recipes (docs/recipes/share/)
+│   ├── Contribute a Recipe (docs/recipes/recipe-template/)
+│   ├── Indicators Examples and Ideas (docs/recipes/examples/)
+│   │
+│   │   Account — Bundles
+│   ├── Account Bundle - Key Details (docs/recipes/account/bundle-account-key-details/)
+│   ├── Account Bundle - Funding Information, NPSP (docs/recipes/account/bundle-account-organization-funding/)
+│   │
+│   │   Account — Indicators (browse & filter - these no longer have their own URL)
+│   ├── Account Recipes (docs/recipes/account/account/)
+│   │     Account Type · Account Industry · Is Government
+│   ├── Account (Nonprofit) (docs/recipes/account/account-nonprofit/)
+│   │     Grant-Making Organization · Matching Gift Organization · Organization Giving Level
+│   │
+│   │   Contact — Bundles
+│   ├── Contact Bundle - Donor Profile (docs/recipes/contact/bundle-contact-donor-profile/)
+│   ├── Contact Bundle - Household Details (docs/recipes/contact/bundle-contact-household/)
+│   ├── Contact Bundle - Communication Preferences (docs/recipes/contact/bundle-contact-communication-preferences/)
+│   ├── Contact Bundle - Communication Preferences Extended (docs/recipes/contact/bundle-communication-preferences-extended/)
+│   ├── Contact - Ideas for Contact Bundles (docs/recipes/contact/ideas-for-contact-bundles/)
+│   │
+│   │   Contact — Indicators (browse & filter - these no longer have their own URL)
+│   ├── Contact Recipes (docs/recipes/contact/contact/)
+│   │     Do Not Call · Email Marketing · Email Opt Out · Is Employee
+│   ├── Contact (Nonprofit) (docs/recipes/contact/contact-nonprofit/)
+│   │     Contact Level · Deceased · Do Not Contact · Donation Frequency · Donation Recency ·
+│   │     Household Compare LY/TY · Household Total Gifts · Legacy Mailing · Mail Marketing ·
+│   │     Membership Due for Renewal · Membership Status · No Postcards Requested · One-Off Donor ·
+│   │     Regular Donor · Regular Donor Status · Seat Supporter · Thanking Requested · Total Gifts
+│   │
+│   │   Case — Indicators (browse & filter)
+│   ├── Case Recipes (docs/recipes/case/case/)
+│   │     Escalated · Origin · Priority · Status
+│   │
+│   │   Opportunity — Indicators (browse & filter)
+│   ├── Opportunity Recipes (docs/recipes/opportunity/opportunity/)
+│   │     Close Date Approaching · High Value Deal · Stage · Stalled
+│   │
+│   │   Nonprofit — cross-object view combining the NPSP indicators above
+│   └── Nonprofit Recipes and Examples (docs/recipes/nonprofit/nonprofit/)
+│
+├── Set Up Salesforce Indicators (docs/setup/)
+│   ├── Setup Overview (docs/setup/overview/)
+│   ├── The Indicator Bundle (docs/setup/indicator-bundle/)
+│   ├── The Indicator Item (docs/setup/indicator-item/)
+│   ├── The Indicator Bundle Item (docs/setup/indicator-bundle-item/)
+│   ├── The Indicator Item Extension (docs/setup/item-extension/)
+│   ├── Add the Bundle to the Lightning Page (docs/setup/add-to-lightning-page/)
+│   └── The Key (docs/setup/the-key/)
+├── Build Glanceable Indicators (docs/best-practices/)
+│   ├── Icon Tips and Colors (docs/best-practices/icon-tips-and-colors/)
+│   ├── Badges and Pills Tips and Colors (docs/best-practices/badges-and-pills/)
+│   ├── Bundle Tips (docs/best-practices/bundle-tips/)
+│   ├── Field and Formula Tips (docs/best-practices/field-and-formula-tips/)
+│   ├── Accessibility Tips (docs/best-practices/accessibility-tips/)
+│   ├── Display Multiple Tips (docs/best-practices/display-multiple/)
+│   ├── About Indicator Actions (docs/best-practices/actions/)
+│   └── SLDS1 and SLDS2 (docs/best-practices/slds2/)
+├── Indicators Components (docs/components/)
+│   ├── Indicator Bundle (docs/components/bundle/)
+│   ├── Flow Components (docs/components/flows/)
+│   ├── Experience Cloud Components (docs/components/experience-cloud/)
 │   └── Other Solutions to Enhance your Salesforce Org (docs/components/other-solutions/)
 │       ├── Component Review Template (docs/components/other-solutions/component-review-template/)
 │       ├── Picklist Image Coding (docs/components/other-solutions/component-picklist-image-coding/)
 │       ├── Dynamic Highlighter (docs/components/other-solutions/component-dynamic-highlighter/)
 │       ├── Record Highlighter (docs/components/other-solutions/component-record-highlighter/)
 │       └── Righteous Lightning Actions (docs/components/other-solutions/righteous-lightning-actions/)
-├── Salesforce Indicators Recipes (docs/recipes/)
-
-        Recipe Ideas and Examples
-        
-        Indicators Ideas (docs/recipes/examples/)
-                Use Case for Indicators for Monitoring and Evaluation (docs/recipes/Use-Case-Indicators-for-Monitoring-&-Evaluation/)
-                Use Case for Program and Case Management (docs/recipes/Use-Case-Program-and-Case-Management/)
-        
-        Account — Bundles
-        
-        Account Account Default (docs/recipes/account/bundle-account-key-details/)
-        Account Organization Funding Information — NPSP Specific (docs/recipes/account/bundle-account-organization-funding/)
-        
-        Account — Indicators
-        
-        Account Account Type (docs/recipes/account/Account-Account-Type/)
-        Account Account Industry (docs/recipes/account/Account-Account-Industry/)
-        Account Organization Giving Level (docs/recipes/account/Account-Organization-Giving-Level/)
-        Account Grant-Making Organization (docs/recipes/account/Account-Grant-Making-Organization/)
-        Account Matching Gift Organization (docs/recipes/account/Account-Matching-Gift-Organization/)
-        Account is Government (docs/recipes/account/Account-‐-Is-Government/)
-        
-        Contact — Bundles (NPSP Specific)
-        
-        Contact Donor Profile (docs/recipes/contact/bundle-contact-donor-profile/)
-        Contact Household (docs/recipes/contact/bundle-contact-household/)
-        Ideas for Contact Bundles (docs/recipes/contact/ideas-for-contact-bundles/)
-        Contact Communication Preferences Simple (docs/recipes/contact/bundle-contact-communication-preferences/)
-        Contact Communication Preferences Extended (docs/recipes/contact/bundle-communication-preferences-extended/)
-        Contact Membership Due for Renewal (docs/recipes/contact/contact-membership-due-for-renewal/)
-        
-        Contact — Indicators
-        
-        Contact Household Total Gifts (docs/recipes/contact/contact-household-total-gifts/)
-        Contact Total Gifts (docs/recipes/contact/contact-total-gifts/)
-        Contact Donation Recency (docs/recipes/contact/contact-donation-recency/)
-        Contact Donation Frequency (docs/recipes/contact/contact-donation-frequency/)
-        Contact Regular Donor Status (docs/recipes/contact/contact-regular-donor-status/)
-        Contact Membership Status (docs/recipes/contact/contact-membership-status/)
-        Contact Household Compare LY TY (docs/recipes/contact/contact-household-compare-lyty/)
-        Contact ‐ Do Not Contact (docs/recipes/contact/contact-do-not-contact/)
-        Contact ‐ Do Not Call (docs/recipes/contact/contact-do-not-call/)
-        Contact ‐ Email Preferences (docs/recipes/contact/contact-email-preferences/)
-
-├── FAQs (docs/FAQs/)
-├── Release Notes (docs/release-notes/)
 ├── Architecture & Technical Documentation (docs/technical-documentation/)
 │   ├── Data Model (docs/technical-documentation/data-model/)
 │   ├── Apex Classes (docs/technical-documentation/apex-classes/)
 │   ├── Lightning Web Components (docs/technical-documentation/lightning-web-components/)
 │   └── Permissions Explained (docs/technical-documentation/permissions-explained/)
+├── Release Notes (docs/release-notes/)
+├── Known Issues (docs/known-issues/)
 └── About Salesforce Indicators (docs/about/)
     ├── Salesforce Indicators Brag Book (docs/about/brag-book/)
-    ├── How to Volunteer (docs/about/how-to-volunteer/)
-    ├── Get Ready to Contribute (docs/about/getting-started-to-contribute/)
+    ├── FAQs (docs/FAQs/)
+    ├── Getting Ready to Contribute (docs/about/getting-ready-to-contribute/)
     └── Open Source Commons Sprints (docs/about/sprints/)
-        ├── 2022 Sprint 1 - November 2-3 - Virtual (docs/about/sprints/2022-sprint-1-nov/)
-        ├── 2023 Sprint 2 - March 29-30 - Virtual (docs/about/sprints/2023-sprint-2-mar/)
-        ├── 2023 Sprint 3 - October 30-31 - Chicago (docs/about/sprints/2023-sprint-3-oct/)
-        ├── 2023 Sprint 4 - November 15-16 - Sydney (docs/about/sprints/2023-sprint-4-nov/)
-        ├── 2024 Sprint 5 - February 6-7 - Virtual (docs/about/sprints/2024-sprint-5-feb/)
-        ├── 2024 Sprint 6 - February 29-March 1 - Sydney (docs/about/sprints/2024-sprint-6-feb/)
-        ├── 2024 Sprint 7 - June 4-5 - London (docs/about/sprints/2024-sprint-7-jun/)
-        └── 2024 Sprint 8 - September 26-27 - Virtual (docs/about/sprints/2024-sprint-8-sep/)
+        └── Open Source Commons Sprints Contributors (docs/about/sprints/contributors/)
 ```

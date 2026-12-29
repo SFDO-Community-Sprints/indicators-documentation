@@ -1,7 +1,7 @@
 ---
 layout: default
 title: The Indicator Bundle Item
-summary: "Link an Indicator Item to a Bundle, and add Click Actions."
+summary: "Link an Indicator Item to a Bundle, and add Actions."
 parent: Set Up Salesforce Indicators
 nav_order: 3
 has_children: false
@@ -15,7 +15,7 @@ next_title: "The Indicator Item Extension"
 
 {% include step-progress.html parent="Set Up Salesforce Indicators" max_steps=6 %}
 
-The Indicator Bundle Items link an [Indicator Item](indicator-item) to an [Indicator Bundle](indicator-bundle). This allows you to set up different bundles that will display at different times or for different sets of users, but re-use the same **Indicator Items** on multiple **Indicator Bundles**. 
+The Indicator Bundle Items link an [Indicator Item](indicator-item.md) to an [Indicator Bundle](indicator-bundle.md). This allows you to set up different bundles that will display at different times or for different sets of users, but re-use the same **Indicator Items** on multiple **Indicator Bundles**. 
 
 {% include erd-diagram.html focus="bi" %}
 
@@ -89,10 +89,10 @@ OR, alternatively:
 {: .issue-title}
 >Known Issues for Actions
 >
->There's a brief screen flicker when displaying a Flow in a modal. See [Known Issues](../technical-documentation/known-issues.md#actions) for this and other Action known issues.
+>There's a brief screen flicker when displaying a Flow in a modal. See [Known Issues](../known-issues/index.md#actions) for this and other Action known issues.
 
 ## Next Steps
 * 🆕 See more details on [Actions](../best-practices/actions.md)
-* Add Optional [Extensions](item-extension)
-* Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key)
+* Add Optional [Extensions](item-extension.md)
+* Add the Bundle to your [Lightning Page](add-to-lightning-page.md) and check [The Key](the-key.md)
 

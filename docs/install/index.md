@@ -42,7 +42,7 @@ Salesforce Indicators is a managed package and has been security reviewed by Sal
 As with all managed packages, the installed package is visible in **Setup** > **Installed Packages**.
 
 ## Using Samples
-See [Getting Started with Salesforce Indicators](../getting-started/index.md) for a guide to the Samples that are installed. 
+See [Path 1 > New to Indicators](../guided-pathway/new-to-indicators.md) for a guide to the Samples that are installed. 
 
 # Post Install Steps
 

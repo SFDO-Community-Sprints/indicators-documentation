@@ -30,7 +30,7 @@ You already have Salesforce Indicators running somewhere in your org. This path 
 
 ### 3. Show a range, not just a value: 🆕Date Range Extensions
 
-* [Indicator Item Extension - Date Ranges](../setup/item-extension.md#text-or-date-value) - use Salesforce Date Literals (`NEXT_N_DAYS:30`, `THIS_YEAR`, and so on) to drive an icon off a date field, not just an exact value.
+* [Indicator Item Extension - Date Ranges](../setup/item-extension.md#indicator-item-extension-fields) - use Salesforce Date Literals (`NEXT_N_DAYS:30`, `THIS_YEAR`, and so on) to drive an icon off a date field, not just an exact value.
 
 ### 4. Change how a Bundle looks: 🆕Badges and Pills
 

@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Known Issues
 nav_order: 115
 has_children: false
@@ -57,7 +58,7 @@ No you have not done anything wrong if you don't see dotted underlines under you
 #### Badges and Pills Icon Alignment
 {: .no_toc }
 
-* Icons on Pills are not vertically centered on Mobile when a [Click Action](../best-practices/actions.md) is added to the Pill. 
+* Icons on Pills are not vertically centered on Mobile when an [Action](../best-practices/actions.md) is added to the Pill. 
 * On desktop, Icons on Badges and Pills are not centered vertically either, and Indicators with an icon are taller than Indicators without one. 
 * ℹ️ This is built into the Lightning Component itself, so it's not something we can fix. 
 

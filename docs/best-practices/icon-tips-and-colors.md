@@ -44,7 +44,7 @@ Just about any other icon can be used by using the _Image_ field option.
 {: .issue-title}
 > SLDS1 and SLDS2
 >
-> See [Known Issues](../technical-documentation/known-issues.md) for important notes about the Icon differences between SLDS1 and SLDS2.
+> See [Known Issues](../known-issues/index.md) for important notes about the Icon differences between SLDS1 and SLDS2.
 
 ## Icons via URL
 
@@ -79,7 +79,7 @@ Da Button Factory also allows you to copy a URL.
 > Using icons directly linked from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution! 
 > If in doubt download the icon as an SVG and create it as a Static Resource or PNG as a document.
 >
-> See [Known Issues](../technical-documentation/known-issues.md) for other known issues about external icons. 
+> See [Known Issues](../known-issues/index.md) for other known issues about external icons. 
 
 ### SVG Downloads
 {: .no_toc }

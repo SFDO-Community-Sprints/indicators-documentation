@@ -15,7 +15,7 @@ next_title: "The Indicator Bundle Item"
 
 {% include step-progress.html parent="Set Up Salesforce Indicators" max_steps=6 %}
 
-See [Indicator Bundle](indicator-bundle) to set up the **Indicator Bundle** before setting up **Indicator Items**.
+See [Indicator Bundle](indicator-bundle.md) to set up the **Indicator Bundle** before setting up **Indicator Items**.
 
 {% include erd-diagram.html focus="i" %}
 
@@ -55,7 +55,7 @@ OR, alternatively:
 |Advanced Field Label| |Enter the Label to be displayed in The Key for this Field. Example: `Account Owner First Name`
 |**Description Section**|
 |Description|`If the Contact's Mobile is Entered the icon will show`||Write something useful here, your future self will thank you
-|**Configuration Section**|||💡 When using [Extensions](item-extension) the Configuration section can be left blank|
+|**Configuration Section**|||💡 When using [Extensions](item-extension.md) the Configuration section can be left blank|
 |Display Multiple| `false`| Should ALL the Extension icons be displayed? |When Multiple Extensions are configured, instead of showing only one Icon based on the Priority order, show all configured Extension Icons. See Extensions for more details.
 |Hover Text|`The Contact has a Mobile Phone No. entered`|Text to display in a popover when the user hovers over the icon|🆕Hover Text is now a Popover and works for Mobile. The **Indicator Name** shows for screen readers. 🆕Hover text can include Merge Fields eg `{!Name}`. 🆕Optionally, To show Field Values in Popovers if there is no **Hover Text** entered, set **Show field value in popover when Hover Text is blank** when [Add the Bundle to the Lightning Page](add-to-lightning-page.md#optional-setup-items).
 |Static Text||Text to display instead of a field value, icon, or image URL (only the first 3 characters or 1 emoji will display). 
@@ -129,5 +129,5 @@ Inverse Icon Foreground| |The color to display for the Icon's background when th
 >Action Icons don't render correctly on Avatars, and Standard/Custom icon color overrides don't work in SLDS2 yet. See [SLDS1 and SLDS2](../best-practices/slds2.md#known-differences) for the details and workarounds.
 
 ## Next Steps
-* Add Optional [Extensions](item-extension)
-* Add the Indicator to a Bundle using [Indicator Bundle Items](indicator-bundle-item)
+* Add Optional [Extensions](item-extension.md)
+* Add the Indicator to a Bundle using [Indicator Bundle Items](indicator-bundle-item.md)

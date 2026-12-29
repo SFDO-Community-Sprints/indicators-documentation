@@ -109,7 +109,7 @@ See [Salesforce Date Literals](https://developer.salesforce.com/docs/atlas.en-us
 {: .issue-title}
 >Known Issues for Date Ranges
 >
->See [Known Issues](../technical-documentation/known-issues.md#date-ranges-and-numeric-values) for full details on the things to know there being no validations for Date Ranges and Date Literals. 
+>See [Known Issues](../known-issues/index.md#date-ranges-and-numeric-values) for full details on the things to know there being no validations for Date Ranges and Date Literals. 
 
 ## Related Content
 {: .no_toc }

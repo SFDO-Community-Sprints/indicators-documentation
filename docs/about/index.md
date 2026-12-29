@@ -5,7 +5,7 @@ has_children: true
 redirect_from:
   - /docs/getting-involved/how-to-volunteer/
   - /docs/about/how-to-volunteer/
-previous_url: "/docs/technical-documentation/known-issues/"
+previous_url: "/docs/known-issues/"
 previous_title: "Known Issues"
 next_url: "/docs/about/brag-book/"
 next_title: "Salesforce Indicators Brag Book"
@@ -73,10 +73,10 @@ Please login to the Trailblazer Community and post your question to the  [Trailb
 
 * August 2024 - Release of Salesforce Indicators on the Appexchange! 
 
-* October 2026 - New Features including clickable **Actions** on the Indicator, plus display Indicators as Badges, or Pills. 
+* January 2027 - Starting the new year with new features including clickable **Actions** on the Indicator, plus display Indicators as Badges, or Pills. 
 
 ## Related Content
-* 🧭 **[Path 3](../guided-pathway/contribute-to-indicators.md) >** [Get Ready to Contribute](getting-ready-to-contribute.md)
+* [Get Ready to Contribute](getting-ready-to-contribute.md)
 * Future - More features to come! See [Help Build Indicators](../guided-pathway/contribute-to-indicators.md).
 * See the [Sprint Pages](../about/sprints/index.md) for the current project team and accomplishments.
 

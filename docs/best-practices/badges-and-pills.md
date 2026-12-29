@@ -61,7 +61,7 @@ Avatar is the default display component. Use Badge or Pill when it makes sense f
 >
 >Pill icons are not vertically centered on Mobile when an [Action](actions.md) is added to the Pill, and are not centered vertically on desktop either. 
 >
->See [Known Issues](../technical-documentation/known-issues.md) for the full list.
+>See [Known Issues](../known-issues/index.md) for the full list.
 
 #### Pill Design Tips
 {: .no_toc }
@@ -96,7 +96,7 @@ Avatar is the default display component. Use Badge or Pill when it makes sense f
 >
 >The hover of the field name only appears if you hover directly over the icon — if there's no icon on the Badge, the field name won't be shown on hover at all, which may be an issue for screen readers. Badge icons also aren't centered vertically within the Badge, and a Badge with an icon is taller than a Badge without one. 
 >
-?See [Known Issues](../technical-documentation/known-issues.md#badges-and-pills) for the full list.
+?See [Known Issues](../known-issues/index.md#badges-and-pills) for the full list.
 
 #### Badge Design Tips
 {: .no_toc }
@@ -163,5 +163,5 @@ As Badges and Pills display so very differently in SLDS1 vs SLDS2, it's importan
 * [Icon Tips and Colors](icon-tips-and-colors.md) for picking colors that work well together and with the SLDS palette.
 * [Indicator Actions](actions.md) for making a Badge, Pill, or Avatar clickable.
 * [SLDS1 and SLDS2](slds2.md) for the broader differences between the Salesforce themes, and Dark Mode.
-* [Known Issues](../technical-documentation/known-issues.md#badges-and-pills) for the full list of Badges and Pills known issues.
+* [Known Issues](../known-issues/index.md#badges-and-pills) for the full list of Badges and Pills known issues.
 * [Build Glanceable Indicators](index.md#gallery-of-indicator-styles-and-themes) for a gallery of what each style looks like across SLDS1, SLDS2, and Dark Mode, plus more tips and tricks for Indicator Items, Icons, and Colors.

@@ -200,9 +200,9 @@ After saving, refresh the Case record page (a full refresh is needed since an ac
 >
 >There's a brief screen flicker when displaying a Flow in a modal.
 >
->See [Known Issues](../technical-documentation/known-issues.md) for other known issues about Actions.
+>See [Known Issues](../known-issues/index.md) for other known issues about Actions.
 
 ## Related Content
 {: .no_toc }
 
-* [Date Ranges](../setup/item-extension.md#text-or-date-value)
+* [Date Ranges](../setup/item-extension.md#indicator-item-extension-fields)

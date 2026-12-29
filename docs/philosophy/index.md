@@ -108,5 +108,5 @@ Indicators isn't about making the record page prettier. It's an admission that n
 
 ## Related Content
 
-* [Build Glanceable Indicators](/docs/best-practices/index.md) for creating the best Indicators for your Users
+* [Build Glanceable Indicators](/docs/best-practices/) for creating the best Indicators for your Users
 * [Recipes](/docs/recipes/find-a-recipe/) for pre-built ideas that you can 🆕preview in your org

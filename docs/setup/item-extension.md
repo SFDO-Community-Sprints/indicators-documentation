@@ -17,7 +17,7 @@ next_title: "Add the Bundle to the Lightning Page"
 
 ## Indicator Item Extension
 
-See [Indicator Item](indicator-item) to set up the **Indicator Item** and [Indicator Bundle Item](indicator-bundle-item) to set up the **Indicator Bundle Item** before setting up **Indicator Item Extensions**.
+See [Indicator Item](indicator-item.md) to set up the **Indicator Item** and [Indicator Bundle Item](indicator-bundle-item.md) to set up the **Indicator Bundle Item** before setting up **Indicator Item Extensions**.
 
 {% include erd-diagram.html focus="ie" %}
 

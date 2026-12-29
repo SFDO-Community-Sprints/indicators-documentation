@@ -29,5 +29,5 @@ These are the Sprints the Salesforce Indicators team have been involved in. Part
 
 ## Related Content
 
-* 🧭 **[Path 3](../../guided-pathway/contribute-to-indicators.md) >**  Become a [Most Valuable Contributors](contributors.md) MVC - the excellent people who have contributed to Indicators on more than one Sprint, and even at Dreamforce! 
+* Become a [Most Valuable Contributors](contributors.md) MVC - the excellent people who have contributed to Indicators on more than one Sprint, and even at Dreamforce! 
 * See [Help Build Indicators](../../guided-pathway/contribute-to-indicators.md) to get involved.

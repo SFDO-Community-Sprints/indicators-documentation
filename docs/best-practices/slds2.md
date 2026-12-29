@@ -32,7 +32,7 @@ Salesforce has a new version of the Lightning Design System (SLDS2) alongside th
 >
 >If you override only one color, the others come from the theme, and the theme's defaults aren't the same everywhere - on SLDS1, an Avatar with a custom **Icon Background** but no **Icon Foreground** shows a black glyph, and on SLDS2 Dark Mode, a Badge or Pill with a light background and no **Badge/Pill Text Color** can show light text on a light background. Whenever you choose a background, choose the foreground and text color with it, and check the result in Dark Mode before you ship. [SLDS2 Styling Hook Variables](icon-tips-and-colors.md#using-color-values) switch to better colors for light or dark themes automatically.
 
-See [Known Issues](../technical-documentation/known-issues.md#icons-colors-shapes-and-sizes) for GitHub tracking and roadmap status on the color-override limitations above.
+See [Known Issues](../known-issues/index.md#icons-colors-shapes-and-sizes) for GitHub tracking and roadmap status on the color-override limitations above.
 
 ## Dark Mode
 

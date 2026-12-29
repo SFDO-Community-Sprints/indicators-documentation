@@ -40,7 +40,7 @@ status: Validated
 
 ### Notes
 
-- Add a second Extension with a higher Minimum (eg `250000`) and a bolder color/static text (`$$$$`) if you want more than one tier, the same way the Contact Donation Frequency recipe tiers its icons (see [Contact Recipes](../docs/recipes/contact/contact.md)).
+- Add a second Extension with a higher Minimum (eg `250000`) and a bolder color/static text (`$$$$`) if you want more than one tier, the same way the Contact Donation Frequency recipe tiers its icons (see [Contact Recipes](/docs/recipes/contact/contact/)).
 
 <details markdown="block" class="recipe-preview">
 <summary>🔍 Preview this Recipe in your Org</summary>

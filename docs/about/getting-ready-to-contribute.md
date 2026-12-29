@@ -27,7 +27,7 @@ If you are coming to a sprint, we don't want you to get discouraged because one 
 
 1. Get to know Salesforce Indicators by reading this Documentation Site. (check the [YouTube video](https://www.youtube.com/watch?v=kHNh1v1CdA4){:target="_blank"} also).
 1. Get an org set up, preferably NPSP.
-    * Install Nonprofit Success Pack (NPSP) into a [Trailhead Playground](https://trailhead.salesforce.com/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground){:target="_blank"}.
+    * Install Nonprofit Success Pack (NPSP) into a [Trailhead Playground](https://trailhead.salesforce.com/content/learn/projects/set-up-a-nonprofit-success-pack-trial-for-trailhead){:target="_blank"}.
     * Or create a Scratch Org (with Sample Data) and install NPSP using [Metadeploy](https://install.salesforce.org/products/npsp/latest/install){:target="_blank"}.
 {% comment %}
 FUTURE:
@@ -69,7 +69,7 @@ We need to update Metadeploy to the latest solution, after we work out where it 
 We specifically need help in the following areas. Please make a post on our **Trailblazer Community Slack Channel** if you have any specific ideas or expertise in these areas. 
 * **The Key** With all our new features, our excellent component The Key needs some love.
 * **Our Documentation** For an app built around helping users get the key information they need to know at-a-glance, and in a very visual and colorful way, this site is seriously lacking visuals. The possibilities with Indicators are endless, so we need help to produce some compelling and real use-cases of Indicators.
-* **Our Video Library** - we've done a few [Videos](../indicators-videos) over the years but they are mostly out of date now, and don't showcase the newest features. 
+* **Our Video Library** - we've done a few [Videos](../recipes/indicators-videos.md) over the years but they are mostly out of date now, and don't showcase the newest features. 
 * **Color theory and Iconography** - help us help people understand which icons and colors are best to use when, especially complying with the SLDS2 Guidelines
 * **Accessibility** - we have *improved* accessibility, but we still have a long way to go, and we'd like some help. 
 * **Translations** - we have some translations in progress, but there is more to do before we can make them live. 

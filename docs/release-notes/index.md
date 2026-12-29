@@ -5,7 +5,7 @@ nav_order: 110
 has_children: false
 previous_url: "/docs/technical-documentation/permissions-explained/"
 previous_title: "Permissions Explained"
-next_url: "/docs/technical-documentation/known-issues/"
+next_url: "/docs/known-issues/"
 next_title: "Known Issues"
 ---
 
@@ -28,8 +28,8 @@ Below are version release notes. Each release note will capture **Highlights** a
 
 * Ensure all new fields are added to the **Page Layouts** in **Custom Metadata Types**. See our example layouts for each of the following CMDT types.  
   * [Indicator Bundle](../setup/indicator-bundle.md#custom-metadata-page-layout)
-  * [Indicator Item](../setup/indicator-item/index.md#custom-metadata-page-layout)
-  * [Indicator Bundle Item](../setup/indicator-bundle-item/index.md#custom-metadata-page-layout)
+  * [Indicator Item](../setup/indicator-item.md#custom-metadata-page-layout)
+  * [Indicator Bundle Item](../setup/indicator-bundle-item.md#custom-metadata-page-layout)
   * [Indicator Item Extension](../setup/item-extension.md#custom-metadata-page-layout)
 
 ### Highlights
@@ -38,14 +38,14 @@ Below are version release notes. Each release note will capture **Highlights** a
 {: .tip-title}
 >New Features!
 >
->There are so many new features in this release, we have added a page [Indicators Navigator](../setup/indicators-navigator.md) where you can see at-a-glance, where each new and existing feature sits within the Setup of Salesforce Indicators. 
+>There are so many new features in this release, we have added a page [Setup Overview](../setup/overview.md) where you can see at-a-glance, where each new and existing feature sits within the Setup of Salesforce Indicators. 
 
-- The Indicator Bundle can now display as **Avatar, Badges or Pills**. Avatar is the original icon style, [Badges, or Pills](../setup/add-to-lightning-page/index.md#indicator-style) can now be set with the new **Indicator Style** property when adding the Bundle to the Lightning Record Page. 
+- The Indicator Bundle can now display as **Avatar, Badges or Pills**. Avatar is the original icon style, [Badges, or Pills](../setup/add-to-lightning-page.md#indicator-style) can now be set with the new **Indicator Style** property when adding the Bundle to the Lightning Record Page. 
 - **Indicators are now clickable!** Set up an [Action](../best-practices/actions.md) on an **Indicator Bundle Item** to open a URL, a Report, another record, a Quick Action, or launch a Screen Flow when the Indicator is clicked. Merge fields are supported in the Action Target, so you can build URLs or Flow parameters from the record's own data. 
 - **Indicator Item Extensions** now support [Date Ranges](../setup/item-extension.md), using standard Salesforce Date Literals (eg `THIS_YEAR`) to control when an icon displays.
 - To help with accessibility, we have now enabled the **Hover Text to display as a Popover**. This allows the Hover Text to be available on Mobile also. A tooltip is shown when you hover over the icon for longer than a second or two - the tooltip shows the name of the Indicator Item. The tooltip helps screen readers know what is on the screen. 
 - **Hover Text** can now show [Field Values](../setup/indicator-item/#indicator-item-fields) using the _Merge Syntax_ (eg `{!Name}` `{!Industry}`), and field values show up as formatted to match what the User sees. 
-- Utility Icons can have their **Foreground color overridden** even in SLDS2 - see [Icon Tips](../best-practices/icon-tips.md). Unfortunately Utility backgrounds don't override and standard icons still can't be overridden in SLDS2 at all, but there is a new feature in Developer Preview in Winter '27 that allows component level styling hooks in SLDS2. _Come join us to build this new feature_. 
+- Utility Icons can have their **Foreground color overridden** even in SLDS2 - see [Icon Tips](../best-practices/icon-tips-and-colors.md). Unfortunately Utility backgrounds don't override and standard icons still can't be overridden in SLDS2 at all, but there is a new feature in Developer Preview in Winter '27 that allows component level styling hooks in SLDS2. _Come join us to build this new feature_. 
 - The **Indicator Bundle is now available on Experience Cloud**, on Record Pages (Beta). See [Experience Cloud](../components/experience-cloud.md)
 - The **Indicator Bundle is now available as a Flow Component**, in addition to the existing single Indicator Item Flow component (Beta). See [Flow component](../components/flows.md).
 - You can now **Preview a Recipe** directly in your org, and **Share a Recipe** with this documentation site, or with other Salesforce Admins. This feature is a game-changer - see [Preview and Share a Recipe](../recipes/share.md)
@@ -54,9 +54,9 @@ Below are version release notes. Each release note will capture **Highlights** a
 ### New and Changed 
 {: .no_toc }
 
-* We have improved the Validation Rules on the Custom Metadata Type objects to prevent you from creating an Indicator that does not show correctly. We've got way more in depth details in [Known Issues](../technical-documentation/known-issues.md) and [Breaking Changes](#breaking-changes) below. 
-* The tooltip now displays the Indicator Name rather than the Field Name. This is better for screen readers. See [Indicator Item](../setup/indicator-item/index.md).
-* (💎 SLDS2 only) For color overrides instead of using html color names `red` or hex color values `#FFFFFF`, the whole of the [Salesforce Color Pallette](https://www.lightningdesignsystem.com/2e1ef8501/p/98b493-styling-hook-index){:target="_blank"} is open to you. Eg enter `var(--slds-g-color-palette-purple-40)` for a vibrant purple that fits with the Salesforce Color Scheme. See [Badges Color Tips](../best-practices/index.md#badge-color-tips) for using these color values for Success, Warning, Error and Info.
+* We have improved the Validation Rules on the Custom Metadata Type objects to prevent you from creating an Indicator that does not show correctly. We've got way more in depth details in [Known Issues](../known-issues/index.md) and [Breaking Changes](#breaking-changes) below. 
+* The tooltip now displays the Indicator Name rather than the Field Name. This is better for screen readers. See [Indicator Item](../setup/indicator-item.md).
+* (💎 SLDS2 only) For color overrides instead of using html color names `red` or hex color values `#FFFFFF`, the whole of the [Salesforce Color Pallette](https://www.lightningdesignsystem.com/2e1ef8501/p/98b493-styling-hook-index){:target="_blank"} is open to you. Eg enter `var(--slds-g-color-palette-purple-40)` for a vibrant purple that fits with the Salesforce Color Scheme. See [Badges Color Tips](../best-practices/badges-and-pills.md#badge-color-tips) for using these color values for Success, Warning, Error and Info.
 * With the change to the **Hover Text** now showing as Popovers, and the tooltip showing the Indicator Name, We've added an option to show the field value in a Popover when **Hover Text** is blank. When adding the Bundle to the Lightning Record Page, check **Show field value in popover when Hover Text is blank**. Check the functionality on Mobile after enabling this to see if this setting is right for your users. This change allows the field values to be formatted too! 
 * Dynamic Forms Bundle Title Style now shows the Icon to distinguish Bundles from regular field regions. The Icon displays as black only. 
 
@@ -94,7 +94,7 @@ Please contact us on our Slack Channel if you experience any issues with this ne
 {: .no_toc }
 
 - **Hover Text Popover overlap:** When **Hover Text** is entered on an Avatar Indicator, the new Popover displays over the top of the standard Tooltip, rather than replacing it. This is to allow for screen readers to show the name of the Indicator Item that is displaying. 
-- **Pill icon alignment:** Pill icons are not vertically aligned on Mobile when a Click Action is added to the Pill. This is unfortunately built into the Lightning Component itself. 
+- **Pill icon alignment:** Pill icons are not vertically aligned on Mobile when an Action is added to the Pill. This is unfortunately built into the Lightning Component itself. 
 - **SLDS2 icon color overrides:** Standard and Custom icons cannot have their colors overridden in SLDS2 - use a Utility Icon (it can have Foreground Color overrides), or an SVG/PNG Static Resource instead. This may be fixable in an upcoming Salesforce Release.
 - **Mobile Badges/Pills:** The Mobile app only shows the SLDS1 style for Badges and Pills, regardless of your org's desktop theme - we suggest sticking with the SLDS1 look for Badges and Pills if your users are often on Mobile.
 - **Badge/Pill icon centering:** Icons in Badges and Pills are not centered vertically, and items with an icon are taller than items without one. This is unfortunately built into the Lightning Component itself. 
@@ -103,7 +103,7 @@ Please contact us on our Slack Channel if you experience any issues with this ne
 - **Boolean Values** don't show on Badges and Pills, ensure **Badge/Pill Text** and **Inverse Badge/Pill Text** are entered. See [#247](https://github.com/SFDO-Community/Salesforce-Indicators/issues/247). 
 - **Dotted Underlines on Indicators** No you have not done anything wrong if you don't see dotted underlines under your Indicators showing that there is a Popover, and your colleague does, even after you have tested it in multiple browsers... This is a feature of Windows touch screen devices, so users can tell that a touch input is available there. (whoever gets one of the new fancy touch screen macs, let us know!).
 
-We've added a full page of [Known Issues](../technical-documentation/known-issues.md) because our mate Claude was so very thorough when we built a full test automated test suite. 
+We've added a full page of [Known Issues](../known-issues/index.md) because our mate Claude was so very thorough when we built a full test automated test suite. 
 
 ### Documentation Updates
 {: .no_toc }

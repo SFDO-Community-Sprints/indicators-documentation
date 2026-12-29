@@ -129,7 +129,8 @@ Ideas collected for four objects that come up constantly. Case and Opportunity n
 - Response Rate tier (needs a rollup of Campaign Members by status first, eg via [DLRS](https://sfdo-community-sprints.github.io/DLRS-Documentation/){:target="_blank"})
 - Days until/since Start Date, for planning at-a-glance
 
-## Other Use Cases for Indicators
+## Other Examples for Indicators
 
 * [Use Case for Indicators for Monitoring and Evaluation](../recipes/nonprofit/nonprofit.md#background-monitoring-and-evaluation)
 * [Use Case for Program and Case Management](../recipes/nonprofit/nonprofit.md#program-and-case-management-ideas)
+* [Indicators Videos](indicators-videos.md) hidden away here until we have a great set of new videos. 

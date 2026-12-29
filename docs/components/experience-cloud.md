@@ -14,7 +14,7 @@ next_title: "Other Solutions to Enhance your Salesforce Org"
 
 ## Using the Indicator Bundle in Experience Cloud
 
-The Experience Cloud version of the Indicator Bundle works the same way as the [Indicator Bundle](../setup/indicator-bundle) on a standard Lightning Record Page, and it uses the same Custom Metadata setup.
+The Experience Cloud version of the Indicator Bundle works the same way as the [Indicator Bundle](../setup/indicator-bundle.md) on a standard Lightning Record Page, and it uses the same Custom Metadata setup.
 
 ### Setup
 
@@ -35,7 +35,7 @@ The Experience Cloud version of the Indicator Bundle works the same way as the [
 {: .warning-title}
 >Test Thoroughly Before Going Live
 >
->Please test thoroughly so that Indicators do not show anything to an external user that they shouldn't see. Remember that [Field-Level Security](../technical-documentation/permissions-explained) still applies - external users only see Indicators for fields they have read access to - but you should still double-check what each Indicator and its Hover Text reveals to an external audience.
+>Please test thoroughly so that Indicators do not show anything to an external user that they shouldn't see. Remember that [Field-Level Security](../technical-documentation/permissions-explained.md) still applies - external users only see Indicators for fields they have read access to - but you should still double-check what each Indicator and its Hover Text reveals to an external audience.
 
 {: .issue-title}
 >Known Issues for Icons
@@ -46,5 +46,5 @@ The Experience Cloud version of the Indicator Bundle works the same way as the [
 
 ## Next Steps
 
-* Set up your [Indicator Bundle](../setup/indicator-bundle), [Indicator Items](../setup/indicator-item), and [Indicator Bundle Items](../setup/indicator-bundle-item) if you haven't already.
-* See [Permissions Explained](../technical-documentation/permissions-explained) to confirm what external users can and can't see.
+* Set up your [Indicator Bundle](../setup/indicator-bundle.md), [Indicator Items](../setup/indicator-item.md), and [Indicator Bundle Items](../setup/indicator-bundle-item.md) if you haven't already.
+* See [Permissions Explained](../technical-documentation/permissions-explained.md) to confirm what external users can and can't see.

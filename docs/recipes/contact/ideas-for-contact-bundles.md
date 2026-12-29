@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Contact - Ideas for Contact Indicators
+title: Contact - Ideas for Contact Bundles
 parent: Contact Recipes
 grand_parent: Recipes and Examples
 has_children: false

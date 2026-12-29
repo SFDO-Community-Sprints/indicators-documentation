@@ -34,7 +34,7 @@ nav_exclude: true
 1. [Decesaed](contact-nonprofit.md#contact-deceased)
 1. [Mail Marketing](contact-nonprofit.md#contact-mail-marketing)
 1. [Email Marketing](contact.md#contact-email-marketing)
-1. [Thanking Requested](contact.md#contact-thanking-requested)
+1. [Thanking Requested](contact-nonprofit.md#contact-thanking-requested)
 1. [Postcards Reuqested](contact-nonprofit.md#contact-no-postcards-requested)
 1. [Legacy Mailing](contact-nonprofit.md#contact-legacy-mailing)
 

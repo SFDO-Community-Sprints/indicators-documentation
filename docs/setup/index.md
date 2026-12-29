@@ -70,9 +70,9 @@ Every feature of Salesforce Indicators, and where to find it in our Help Docs. T
 ## Extensions
 {: .no_toc }
 
-* **[Text Comparisons](item-extension.md#text-or-date-value)** - Contains, Does Not Equal, Equals, and Starts With.
+* **[Text Comparisons](item-extension.md#indicator-item-extension-fields)** - Contains, Does Not Equal, Equals, and Starts With.
 * **[Numeric Ranges](item-extension.md#indicator-item-extension-fields)** - Minimum and Maximum values for Number, Currency, or Percent fields.
-* 🆕**[Date Ranges](item-extension.md#text-or-date-value)** - Date Literals and relative date comparisons, like `NEXT 30 DAYS`.
+* 🆕**[Date Ranges](item-extension.md#indicator-item-extension-fields)** - Date Literals and relative date comparisons, like `NEXT 30 DAYS`.
 
 ## Bundle Items
 {: .no_toc }
@@ -95,4 +95,4 @@ Every feature of Salesforce Indicators, and where to find it in our Help Docs. T
 {: .no_toc }
 
 * [Build Glanceable Indicators](../best-practices/index.md) for tips, tricks, and design guidance.
-* [Known Issues](../technical-documentation/known-issues.md) for known bugs and limitations.
+* [Known Issues](../known-issues/index.md) for known bugs and limitations.
